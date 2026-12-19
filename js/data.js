@@ -1805,15 +1805,15 @@ const CV_DATA = {
         id: "Sarjana Pendidikan Industri — Teknologi Instrumen Presisi"
       },
       description: {
-        en: "January 2013. Overall grade: Good (70.09%). Graduation project: Excellent — an evacuated-tube solar heater, honored by the faculty. The degree is officially equated to a Bachelor of Science and Education (Industrial Education).",
-        ar: "يناير 2013. التقدير العام: جيد (70.09٪). مشروع التخرج: امتياز — السخان الشمسي ذو الأنابيب المفرغة، وكرّمته الكلية. والدرجة معادلة رسميًا ببكالوريوس العلوم والتربية، شعبة تعليم صناعي.",
-        zh: "2013年1月。总评：良好（70.09%）。毕业设计：优秀——真空管太阳能热水器，并获学院表彰。该学位经官方认定等同于理学与教育学士（工业教育方向）。",
-        es: "Enero de 2013. Calificación general: Bien (70,09 %). Proyecto de graduación: Excelente — un calentador solar de tubos de vacío, distinguido por la facultad. El título está oficialmente equiparado a una Licenciatura en Ciencias y Educación (Educación Industrial).",
-        fr: "Janvier 2013. Mention générale : Bien (70,09 %). Projet de fin d’études : Excellent — un chauffe-eau solaire à tubes sous vide, distingué par la faculté. Le diplôme est officiellement équivalent à une licence en sciences et éducation (enseignement industriel).",
-        tr: "Ocak 2013. Genel başarı: İyi (%70,09). Mezuniyet projesi: Üstün başarı — fakülte tarafından takdir edilen vakum tüplü güneş ısıtıcısı. Derece, resmî olarak Fen ve Eğitim Bilimleri Lisansına (Endüstriyel Eğitim) denktir.",
-        ko: "2013년 1월. 전체 성적: 양호(70.09%). 졸업 프로젝트: 우수 — 진공관 태양열 온수기로 학부 표창을 받았습니다. 이 학위는 이학 및 교육학 학사(산업교육)에 공식적으로 동등하게 인정됩니다.",
-        ja: "2013年1月。総合評価：良（70.09%）。卒業プロジェクト：優秀——真空管式太陽熱温水器で、学部から表彰を受けた。本学位は理学・教育学学士（産業教育）に公式に相当する。",
-        id: "Januari 2013. Nilai keseluruhan: Baik (70,09%). Proyek kelulusan: Unggul — pemanas air tenaga surya tabung vakum yang dihargai fakultas. Gelar ini secara resmi disetarakan dengan Sarjana Sains dan Pendidikan (Pendidikan Industri)."
+        en: "January 2013. Overall grade: Good (70.09%). Graduation project: Excellent — an evacuated-tube solar heater, honored by the faculty.",
+        ar: "يناير 2013. التقدير العام: جيد (70.09٪). مشروع التخرج: امتياز — السخان الشمسي ذو الأنابيب المفرغة، وكرّمته الكلية.",
+        zh: "2013年1月。总评：良好（70.09%）。毕业设计：优秀——真空管太阳能热水器，并获学院表彰。",
+        es: "Enero de 2013. Calificación general: Bien (70,09 %). Proyecto de graduación: Excelente — un calentador solar de tubos de vacío, distinguido por la facultad.",
+        fr: "Janvier 2013. Mention générale : Bien (70,09 %). Projet de fin d’études : Excellent — un chauffe-eau solaire à tubes sous vide, distingué par la faculté.",
+        tr: "Ocak 2013. Genel başarı: İyi (%70,09). Mezuniyet projesi: Üstün başarı — fakülte tarafından takdir edilen vakum tüplü güneş ısıtıcısı.",
+        ko: "2013년 1월. 전체 성적: 양호(70.09%). 졸업 프로젝트: 우수 — 진공관 태양열 온수기로 학부 표창을 받았습니다.",
+        ja: "2013年1月。総合評価：良（70.09%）。卒業プロジェクト：優秀——真空管式太陽熱温水器で、学部から表彰を受けた。",
+        id: "Januari 2013. Nilai keseluruhan: Baik (70,09%). Proyek kelulusan: Unggul — pemanas air tenaga surya tabung vakum yang dihargai fakultas."
       }
     }
   ],
