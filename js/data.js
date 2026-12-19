@@ -1826,15 +1826,15 @@ const CV_DATA = {
         id: "Pelatihan Profesional"
       },
       description: {
-        en: "A professional training program in Arabic language pedagogy, completed in 2020–2021; it is not an academic master’s degree.",
-        ar: "برنامج تدريب مهني في تعليم اللغة العربية، أُنجز في 2020–2021، وليس درجة ماجستير أكاديمية.",
-        zh: "阿拉伯语教学法专业培训课程，于2020–2021年完成；并非学术硕士学位。",
-        es: "Programa de formación profesional en pedagogía de la lengua árabe, completado en 2020–2021; no es un máster académico.",
-        fr: "Programme de formation professionnelle en pédagogie de la langue arabe, achevé en 2020–2021 ; il ne s’agit pas d’un master académique.",
-        tr: "2020–2021 yıllarında tamamlanan, Arapça dil pedagojisinde mesleki eğitim programı; akademik yüksek lisans derecesi değildir.",
-        ko: "2020–2021년에 이수한 아랍어 교수법 전문 연수 과정이며, 학술 석사 학위는 아닙니다.",
-        ja: "2020–2021年に修了した、アラビア語教授法に関する専門研修課程であり、学術的な修士号ではない。",
-        id: "Program pelatihan profesional dalam pedagogi bahasa Arab, diselesaikan pada 2020–2021; bukan gelar master akademik."
+        en: "A specialized professional training program in the methodology of teaching Arabic to non-native speakers and preparing its teachers, covering the foundations of training the four language skills, lesson planning, selecting learning activities and materials, and assessing student learning.",
+        ar: "برنامج تدريب مهني متخصص في منهجية تعليم العربية للناطقين بغيرها وتأهيل معلّميها، يتناول أسس تدريب المهارات اللغوية الأربع، وتخطيط الدروس، واختيار الأنشطة والمواد التعليمية، وتقويم تعلّم الطلاب.",
+        zh: "面向非母语学习者的阿拉伯语教学法及教师培养专业培训课程，涵盖四项语言技能训练基础、课程规划、学习活动与教材选择，以及学生学习评估。",
+        es: "Programa especializado de formación profesional en metodología de enseñanza del árabe a no nativos y preparación de sus docentes, que abarca los fundamentos de la formación en las cuatro destrezas lingüísticas, la planificación de lecciones, la selección de actividades y materiales didácticos, y la evaluación del aprendizaje.",
+        fr: "Programme spécialisé de formation professionnelle en méthodologie d’enseignement de l’arabe aux non-natifs et préparation de ses enseignants, couvrant les fondements de l’entraînement aux quatre compétences linguistiques, la planification des cours, le choix des activités et des supports pédagogiques, et l’évaluation des apprentissages.",
+        tr: "Ana dili Arapça olmayanlara Arapça öğretimi metodolojisi ve öğretmenlerinin yetiştirilmesine yönelik uzmanlaşmış mesleki eğitim programı; dört dil becerisinin eğitiminin temellerini, ders planlamayı, öğrenme etkinlikleri ve materyallerinin seçimini ve öğrenci öğrenmesinin değerlendirilmesini kapsar.",
+        ko: "비원어민 대상 아랍어 교수법과 교사 양성을 다루는 전문 연수 과정으로, 네 가지 언어 기능 훈련의 기초, 수업 계획, 학습 활동 및 교재 선택, 학생 학습 평가를 포함합니다.",
+        ja: "非母語話者向けアラビア語教授法とその教員養成を扱う専門研修課程で、四つの言語技能の訓練の基礎、授業計画、学習活動と教材の選択、学生の学習評価を扱う。",
+        id: "Program pelatihan profesional khusus dalam metodologi pengajaran bahasa Arab bagi penutur non-native dan persiapan gurunya, mencakup dasar-dasar pelatihan empat keterampilan berbahasa, perencanaan pelajaran, pemilihan aktivitas dan bahan pembelajaran, serta penilaian pembelajaran siswa."
       }
     },
     {
@@ -1885,15 +1885,15 @@ const CV_DATA = {
         id: "Pelatihan Profesional"
       },
       description: {
-        en: "One integrated professional pathway covering leadership, strategic planning, marketing, project management, human resources, and financial management; it is not an academic MBA degree.",
-        ar: "مسار مهني واحد متكامل في القيادة والتخطيط الاستراتيجي والتسويق وإدارة المشروعات والموارد البشرية والإدارة المالية، وليس درجة ماجستير أكاديمية في إدارة الأعمال.",
-        zh: "一项综合专业课程，涵盖领导力、战略规划、市场营销、项目管理、人力资源与财务管理；并非学术工商管理硕士学位。",
-        es: "Itinerario profesional integrado en liderazgo, planificación estratégica, marketing, gestión de proyectos, recursos humanos y gestión financiera; no es un MBA académico.",
-        fr: "Parcours professionnel intégré en leadership, planification stratégique, marketing, gestion de projets, ressources humaines et gestion financière ; il ne s’agit pas d’un MBA académique.",
-        tr: "Liderlik, stratejik planlama, pazarlama, proje yönetimi, insan kaynakları ve finansal yönetimi kapsayan bütünleşik mesleki program; akademik MBA derecesi değildir.",
-        ko: "통합 전문 과정으로, 리더십, 전략 기획, 마케팅, 프로젝트 관리, 인적 자원, 재무 관리를 다루며 학술 MBA 학위는 아닙니다.",
-        ja: "統合専門課程で、リーダーシップ、戦略計画、マーケティング、プロジェクトマネジメント、人事、財務管理を扱う。学術的なMBA学位ではない。",
-        id: "Jalur profesional terpadu mencakup kepemimpinan, perencanaan strategis, pemasaran, manajemen proyek, sumber daya manusia, dan manajemen keuangan; bukan gelar MBA akademik."
+        en: "One integrated professional pathway covering leadership, strategic planning, marketing, project management, human resources, and financial management.",
+        ar: "مسار مهني واحد متكامل في القيادة والتخطيط الاستراتيجي والتسويق وإدارة المشروعات والموارد البشرية والإدارة المالية.",
+        zh: "一项综合专业课程，涵盖领导力、战略规划、市场营销、项目管理、人力资源与财务管理。",
+        es: "Itinerario profesional integrado en liderazgo, planificación estratégica, marketing, gestión de proyectos, recursos humanos y gestión financiera.",
+        fr: "Parcours professionnel intégré en leadership, planification stratégique, marketing, gestion de projets, ressources humaines et gestion financière.",
+        tr: "Liderlik, stratejik planlama, pazarlama, proje yönetimi, insan kaynakları ve finansal yönetimi kapsayan bütünleşik mesleki program.",
+        ko: "통합 전문 과정으로, 리더십, 전략 기획, 마케팅, 프로젝트 관리, 인적 자원, 재무 관리를 다루며.",
+        ja: "統合専門課程で、リーダーシップ、戦略計画、マーケティング、プロジェクトマネジメント、人事、財務管理を扱う。",
+        id: "Jalur profesional terpadu mencakup kepemimpinan, perencanaan strategis, pemasaran, manajemen proyek, sumber daya manusia, dan manajemen keuangan."
       },
       courses: {
         en: [
