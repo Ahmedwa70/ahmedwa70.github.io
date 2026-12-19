@@ -188,15 +188,15 @@ const CV_DATA = {
       id: "Perancang Pengalaman Belajar Digital"
     },
     description: {
-      en: "An Arabic language educator specializing in teaching Arabic to non-native speakers — particularly international learners from diverse cultural backgrounds — while developing innovative digital learning solutions.",
-      ar: "معلّم لغة عربية متخصص في تعليم العربية للناطقين بغيرها، وخاصة المتعلمين الدوليين من مختلف الخلفيات الثقافية، ويطوّر حلولًا تعليمية رقمية مبتكرة.",
-      zh: "一位国际阿拉伯语教育专家，专注于为非母语学习者——尤其是来自不同文化背景的国际学生——教授阿拉伯语，同时致力于开发创新的数字化学习方案。",
-      es: "Educador internacional de lengua árabe especializado en la enseñanza del árabe a hablantes no nativos —en particular, estudiantes internacionales de orígenes culturales diversos— mientras desarrolla soluciones de aprendizaje digital innovadoras.",
-      fr: "Enseignant international de langue arabe, spécialisé dans l'enseignement de l'arabe aux locuteurs non natifs — en particulier aux apprenants internationaux issus de milieux culturels variés — tout en développant des solutions d'apprentissage numérique innovantes.",
-      tr: "Ana dili Arapça olmayan öğrencilere — özellikle farklı kültürel geçmişlere sahip uluslararası öğrencilere — Arapça öğretiminde uzmanlaşmış, aynı zamanda yenilikçi dijital öğrenme çözümleri geliştiren uluslararası bir Arapça dil eğitmeni.",
-      ko: "비원어민, 특히 다양한 문화적 배경을 가진 국제 학습자를 대상으로 아랍어 교육을 전문으로 하며, 혁신적인 디지털 학습 솔루션을 개발하는 국제 아랍어 교육 전문가입니다.",
-      ja: "非母語話者、特に多様な文化的背景を持つ国際的な学習者を対象にアラビア語教育を専門とし、革新的なデジタル学習ソリューションの開発にも取り組む国際アラビア語教育者です。",
-      id: "Pendidik bahasa Arab internasional yang berfokus pada pengajaran bahasa Arab untuk penutur non-native — khususnya pelajar internasional dari berbagai latar belakang budaya — sekaligus mengembangkan solusi pembelajaran digital yang inovatif."
+      en: "An Arabic language educator specializing in teaching Arabic to non-native speakers — particularly international learners from diverse cultural backgrounds — while developing interactive digital learning solutions.",
+      ar: "معلّم لغة عربية متخصص في تعليم العربية للناطقين بغيرها، وخاصة المتعلمين الدوليين من مختلف الخلفيات الثقافية، ويطوّر حلولًا تعليمية رقمية تفاعلية.",
+      zh: "一位国际阿拉伯语教育专家，专注于为非母语学习者——尤其是来自不同文化背景的国际学生——教授阿拉伯语，同时致力于开发互动式数字化学习方案。",
+      es: "Educador internacional de lengua árabe especializado en la enseñanza del árabe a hablantes no nativos —en particular, estudiantes internacionales de orígenes culturales diversos— mientras desarrolla soluciones interactivas de aprendizaje digital.",
+      fr: "Enseignant international de langue arabe, spécialisé dans l'enseignement de l'arabe aux locuteurs non natifs — en particulier aux apprenants internationaux issus de milieux culturels variés — tout en développant des solutions interactives d'apprentissage numérique.",
+      tr: "Ana dili Arapça olmayan öğrencilere — özellikle farklı kültürel geçmişlere sahip uluslararası öğrencilere — Arapça öğretiminde uzmanlaşmış, aynı zamanda etkileşimli dijital öğrenme çözümleri geliştiren uluslararası bir Arapça dil eğitmeni.",
+      ko: "비원어민, 특히 다양한 문화적 배경을 가진 국제 학습자를 대상으로 아랍어 교육을 전문으로 하며, 상호작용형 디지털 학습 솔루션을 개발하는 국제 아랍어 교육 전문가입니다.",
+      ja: "非母語話者、特に多様な文化的背景を持つ国際的な学習者を対象にアラビア語教育を専門とし、対話型デジタル学習ソリューションの開発にも取り組む国際アラビア語教育者です。",
+      id: "Pendidik bahasa Arab internasional yang berfokus pada pengajaran bahasa Arab untuk penutur non-native — khususnya pelajar internasional dari berbagai latar belakang budaya — sekaligus mengembangkan solusi pembelajaran digital yang interaktif."
     }
   },
 
@@ -226,55 +226,55 @@ const CV_DATA = {
         "I have spent years teaching Arabic to non-native speakers, working directly with learners from a wide range of linguistic and cultural backgrounds, each bringing a different way of approaching a new language.",
         "I understand the real challenges of learning Arabic as a second language — from its writing system and phonetics to grammar and cultural context — and I design every lesson around that understanding rather than a one-size-fits-all template.",
         "I combine modern teaching methods with educational technology to build interactive learning experiences, moving beyond rote memorization to make learning Arabic feel like genuine communication rather than a theoretical exercise.",
-        "My professional path brings together industrial education and precision-instrument technology, school teaching in computing and Arabic, participation in quality assurance and educational accreditation, and earlier work in motion graphics and broadcast advertising. Advanced professional training in leadership, strategic planning, and project management further informs how I design and lead educational initiatives."
+        "My professional path brings together industrial education and precision-instrument technology, school teaching in computing and Arabic, participation in quality assurance and educational accreditation, and earlier work in motion graphics and broadcast advertising. Professional training in leadership, strategic planning, and project management further informs how I design and lead educational initiatives."
       ],
       ar: [
         "أعمل مدرسًا للغة العربية للناطقين بغيرها منذ سنوات، وقد أتاح لي هذا المسار التعامل المباشر مع متعلمين من خلفيات لغوية وثقافية متنوعة حول العالم، لكل منهم طريقة تفكير مختلفة في اكتساب لغة جديدة.",
         "أفهم جيدًا التحديات التي تواجه متعلم العربية كلغة ثانية، من نظام الكتابة والصوتيات إلى القواعد والسياق الثقافي، وأصمم دروسي بناءً على هذا الفهم لا على قالب تعليمي واحد يناسب الجميع.",
         "أدمج بين أساليب التدريس الحديثة والتكنولوجيا التعليمية لبناء تجارب تعلم تفاعلية، بعيدًا عن الحفظ التقليدي، تجعل تعلم العربية عملية تواصل حي أكثر منها درسًا نظريًا.",
-        "يجمع مساري المهني بين التعليم الصناعي وتكنولوجيا الأجهزة الدقيقة، وتدريس الحاسب الآلي واللغة العربية في المدرسة، والمشاركة في ضمان الجودة واعتماد التعليم، وخبرة سابقة في الرسوم المتحركة والإعلانات التلفزيونية. كما يدعم تأهيلي المهني المتقدم في القيادة والتخطيط الاستراتيجي وإدارة المشروعات تصميم المبادرات التعليمية وقيادتها."
+        "يجمع مساري المهني بين التعليم الصناعي وتكنولوجيا الأجهزة الدقيقة، وتدريس الحاسب الآلي واللغة العربية في المدرسة، والمشاركة في ضمان الجودة واعتماد التعليم، وخبرة سابقة في الرسوم المتحركة والإعلانات التلفزيونية. كما يدعم تأهيلي المهني في القيادة والتخطيط الاستراتيجي وإدارة المشروعات تصميم المبادرات التعليمية وقيادتها."
       ],
       zh: [
         "多年来，我一直从事阿拉伯语作为第二语言的教学工作，直接接触来自世界各地、语言和文化背景各异的学习者，每个人理解新语言的方式都不尽相同。",
         "我深知非母语者学习阿拉伯语所面临的真正挑战——从书写系统、语音到语法和文化背景——我依据这种理解设计每一堂课，而不是套用一成不变的教学模板。",
         "我将现代教学方法与教育科技相结合，打造互动式学习体验，摆脱死记硬背的传统方式，让学习阿拉伯语更像是一场真实的交流，而非枯燥的理论课。",
-        "我的职业道路融合了工业教育与精密仪器技术、学校计算机与阿拉伯语教学、质量保障与教育认证工作，以及早期的动态图形与电视广告经验。我在领导力、战略规划和项目管理方面的高级专业培训，也为教育项目的设计与领导提供了支持。"
+        "我的职业道路融合了工业教育与精密仪器技术、学校计算机与阿拉伯语教学、质量保障与教育认证工作，以及早期的动态图形与电视广告经验。我在领导力、战略规划和项目管理方面的专业培训，也为教育项目的设计与领导提供了支持。"
       ],
       es: [
         "Llevo años enseñando árabe a hablantes no nativos, trabajando directamente con estudiantes de una amplia variedad de orígenes lingüísticos y culturales, cada uno con una forma distinta de abordar un nuevo idioma.",
         "Comprendo los verdaderos desafíos de aprender árabe como segunda lengua —desde su sistema de escritura y fonética hasta la gramática y el contexto cultural— y diseño cada clase a partir de esa comprensión, en lugar de aplicar una plantilla única para todos.",
         "Combino métodos de enseñanza modernos con tecnología educativa para crear experiencias de aprendizaje interactivas, dejando atrás la memorización mecánica para que aprender árabe se sienta como una comunicación real y no como un ejercicio teórico.",
-        "Mi trayectoria profesional combina la educación industrial y la tecnología de instrumentos de precisión, la enseñanza escolar de informática y árabe, la participación en garantía de calidad y acreditación educativa, y una experiencia anterior en grafismo en movimiento y publicidad televisiva. Mi formación profesional avanzada en liderazgo, planificación estratégica y gestión de proyectos también respalda el diseño y la dirección de iniciativas educativas."
+        "Mi trayectoria profesional combina la educación industrial y la tecnología de instrumentos de precisión, la enseñanza escolar de informática y árabe, la participación en garantía de calidad y acreditación educativa, y una experiencia anterior en grafismo en movimiento y publicidad televisiva. Mi formación profesional en liderazgo, planificación estratégica y gestión de proyectos también respalda el diseño y la dirección de iniciativas educativas."
       ],
       fr: [
         "Depuis plusieurs années, j'enseigne l'arabe à des locuteurs non natifs, en travaillant directement avec des apprenants d'horizons linguistiques et culturels très variés, chacun abordant une nouvelle langue à sa manière.",
         "Je comprends les véritables défis de l'apprentissage de l'arabe en tant que langue seconde — de son système d'écriture et de sa phonétique à sa grammaire et son contexte culturel — et je conçois chaque cours à partir de cette compréhension, plutôt que d'appliquer un modèle unique.",
         "J'associe des méthodes d'enseignement modernes à la technologie éducative pour créer des expériences d'apprentissage interactives, en allant au-delà de la mémorisation mécanique afin que l'apprentissage de l'arabe ressemble à une véritable communication plutôt qu'à un exercice théorique.",
-        "Mon parcours professionnel associe l’enseignement industriel et la technologie des instruments de précision, l’enseignement scolaire de l’informatique et de l’arabe, la participation à l’assurance qualité et à l’accréditation éducative, ainsi qu’une expérience antérieure en graphisme animé et publicité télévisée. Ma formation professionnelle avancée en leadership, planification stratégique et gestion de projets soutient également la conception et la conduite d’initiatives éducatives."
+        "Mon parcours professionnel associe l’enseignement industriel et la technologie des instruments de précision, l’enseignement scolaire de l’informatique et de l’arabe, la participation à l’assurance qualité et à l’accréditation éducative, ainsi qu’une expérience antérieure en graphisme animé et publicité télévisée. Ma formation professionnelle en leadership, planification stratégique et gestion de projets soutient également la conception et la conduite d’initiatives éducatives."
       ],
       tr: [
         "Yıllardır ana dili Arapça olmayan öğrencilere Arapça öğretiyorum; dünyanın dört bir yanından, dil ve kültürel geçmişleri birbirinden çok farklı öğrencilerle doğrudan çalışıyorum ve her biri yeni bir dile farklı bir şekilde yaklaşıyor.",
         "Arapçayı ikinci dil olarak öğrenmenin gerçek zorluklarını iyi biliyorum — yazı sistemi ve fonetikten dilbilgisine ve kültürel bağlama kadar — ve her dersi herkese uyan tek bir şablona göre değil, bu anlayış üzerine tasarlıyorum.",
         "Modern öğretim yöntemlerini eğitim teknolojisiyle birleştirerek etkileşimli öğrenme deneyimleri oluşturuyorum; ezber yerine, Arapça öğrenmeyi teorik bir alıştırmadan çok gerçek bir iletişim deneyimi haline getiriyorum.",
-        "Mesleki yolculuğum; endüstriyel eğitim ve hassas cihaz teknolojisini, okulda bilgisayar ve Arapça öğretimini, kalite güvencesi ve eğitim akreditasyonu çalışmalarına katılımı ve daha önceki hareketli grafik ile televizyon reklamcılığı deneyimini bir araya getiriyor. Liderlik, stratejik planlama ve proje yönetimindeki ileri mesleki eğitimim, eğitim girişimlerinin tasarlanmasına ve yönetilmesine de katkı sağlıyor."
+        "Mesleki yolculuğum; endüstriyel eğitim ve hassas cihaz teknolojisini, okulda bilgisayar ve Arapça öğretimini, kalite güvencesi ve eğitim akreditasyonu çalışmalarına katılımı ve daha önceki hareketli grafik ile televizyon reklamcılığı deneyimini bir araya getiriyor. Liderlik, stratejik planlama ve proje yönetimindeki mesleki eğitimim, eğitim girişimlerinin tasarlanmasına ve yönetilmesine de katkı sağlıyor."
       ],
       ko: [
         "저는 오랫동안 비원어민을 대상으로 아랍어를 가르쳐 왔으며, 언어적·문화적 배경이 매우 다양한 전 세계 학습자들과 직접 소통해 왔습니다. 각 학습자는 새로운 언어에 접근하는 방식이 저마다 다릅니다.",
         "저는 아랍어를 제2언어로 배우는 데 따르는 실제적인 어려움—문자 체계와 발음부터 문법, 문화적 맥락까지—을 잘 이해하고 있으며, 획일적인 틀이 아니라 이러한 이해를 바탕으로 매 수업을 설계합니다.",
         "저는 현대적인 교수법과 교육 기술을 결합해 상호작용적인 학습 경험을 만듭니다. 단순 암기를 넘어, 아랍어 학습이 이론적인 연습이 아니라 진정한 소통처럼 느껴지도록 합니다.",
-        "제 경력은 산업교육과 정밀기기 기술, 학교에서의 컴퓨터 및 아랍어 교육, 품질보증과 교육 인증 참여, 그리고 이전의 모션 그래픽 및 방송 광고 경험을 아우릅니다. 리더십, 전략 기획, 프로젝트 관리 분야의 고급 전문 연수는 교육 이니셔티브를 설계하고 이끄는 데에도 도움이 됩니다."
+        "제 경력은 산업교육과 정밀기기 기술, 학교에서의 컴퓨터 및 아랍어 교육, 품질보증과 교육 인증 참여, 그리고 이전의 모션 그래픽 및 방송 광고 경험을 아우릅니다. 리더십, 전략 기획, 프로젝트 관리 분야의 전문 연수는 교육 이니셔티브를 설계하고 이끄는 데에도 도움이 됩니다."
       ],
       ja: [
         "私は長年にわたり、非母語話者にアラビア語を教えてきました。世界各地の、言語的・文化的背景が大きく異なる学習者と直接向き合い、それぞれが新しい言語に対して異なるアプローチを持っていることを実感してきました。",
         "文字体系や発音から文法、文化的背景に至るまで、第二言語としてアラビア語を学ぶ際の本質的な難しさを理解しており、画一的なテンプレートではなく、その理解に基づいて一つひとつの授業を設計しています。",
         "現代的な教授法と教育テクノロジーを組み合わせ、双方向的な学習体験を構築しています。単なる暗記にとどまらず、アラビア語学習が理論的な練習ではなく本物のコミュニケーションのように感じられることを目指しています。",
-        "私の専門的歩みは、産業教育と精密機器技術、学校におけるコンピュータとアラビア語の指導、品質保証と教育認証への参加、そしてモーショングラフィックスとテレビ広告の経験を結びつけています。リーダーシップ、戦略計画、プロジェクトマネジメントに関する高度な専門研修も、教育イニシアチブの設計と推進を支えています。"
+        "私の専門的歩みは、産業教育と精密機器技術、学校におけるコンピュータとアラビア語の指導、品質保証と教育認証への参加、そしてモーショングラフィックスとテレビ広告の経験を結びつけています。リーダーシップ、戦略計画、プロジェクトマネジメントに関する専門研修も、教育イニシアチブの設計と推進を支えています。"
       ],
       id: [
         "Selama bertahun-tahun saya mengajar bahasa Arab kepada penutur non-native, bekerja langsung dengan pelajar dari beragam latar belakang bahasa dan budaya, yang masing-masing memiliki cara berbeda dalam mempelajari bahasa baru.",
         "Saya memahami tantangan nyata dalam mempelajari bahasa Arab sebagai bahasa kedua — mulai dari sistem tulisan dan fonetik hingga tata bahasa dan konteks budaya — dan saya merancang setiap pelajaran berdasarkan pemahaman tersebut, bukan mengikuti satu templat yang sama untuk semua orang.",
         "Saya memadukan metode pengajaran modern dengan teknologi pendidikan untuk membangun pengalaman belajar yang interaktif, melampaui hafalan semata agar belajar bahasa Arab terasa seperti komunikasi yang nyata, bukan sekadar latihan teoretis.",
-        "Perjalanan profesional saya memadukan pendidikan industri dan teknologi instrumen presisi, pengajaran komputer dan bahasa Arab di sekolah, partisipasi dalam penjaminan mutu dan akreditasi pendidikan, serta pengalaman sebelumnya dalam grafis gerak dan iklan televisi. Pelatihan profesional lanjutan saya dalam kepemimpinan, perencanaan strategis, dan manajemen proyek juga mendukung perancangan dan kepemimpinan inisiatif pendidikan."
+        "Perjalanan profesional saya memadukan pendidikan industri dan teknologi instrumen presisi, pengajaran komputer dan bahasa Arab di sekolah, partisipasi dalam penjaminan mutu dan akreditasi pendidikan, serta pengalaman sebelumnya dalam grafis gerak dan iklan televisi. Pelatihan profesional saya dalam kepemimpinan, perencanaan strategis, dan manajemen proyek juga mendukung perancangan dan kepemimpinan inisiatif pendidikan."
       ]
     }
   },
@@ -399,15 +399,15 @@ const CV_DATA = {
         id: "Inovasi Pendidikan"
       },
       description: {
-        en: "Creator of the Interactive Arabic Learning System — combining interactive lessons, speaking activities, and classroom technology.",
-        ar: "مبتكر نظام التعلم التفاعلي للغة العربية — يجمع بين الدروس التفاعلية وأنشطة المحادثة وتقنيات الفصل الدراسي.",
-        zh: "阿拉伯语互动学习系统的创立者——融合互动课程、口语活动与课堂技术。",
-        es: "Creador del Sistema Interactivo de Aprendizaje de Árabe, que combina lecciones interactivas, actividades orales y tecnología en el aula.",
-        fr: "Créateur du Système d'Apprentissage Interactif de l'Arabe, alliant leçons interactives, activités orales et technologie en classe.",
-        tr: "Etkileşimli dersleri, konuşma etkinliklerini ve sınıf teknolojisini bir araya getiren İnteraktif Arapça Öğrenme Sistemi'nin yaratıcısı.",
-        ko: "인터랙티브 레슨, 말하기 활동, 교실 기술을 결합한 '대화형 아랍어 학습 시스템'의 창시자.",
-        ja: "インタラクティブなレッスン、スピーキング活動、教室テクノロジーを組み合わせた「アラビア語対話型学習システム」の創設者。",
-        id: "Pencipta Sistem Pembelajaran Interaktif Bahasa Arab — memadukan pelajaran interaktif, aktivitas berbicara, dan teknologi kelas."
+        en: "Developer of the Interactive Arabic Learning System — combining interactive lessons, speaking activities, and classroom technology.",
+        ar: "مطوّر نظام التعلم التفاعلي للغة العربية — يجمع بين الدروس التفاعلية وأنشطة المحادثة وتقنيات الفصل الدراسي.",
+        zh: "阿拉伯语互动学习系统的开发者——融合互动课程、口语活动与课堂技术。",
+        es: "Desarrollador del Sistema Interactivo de Aprendizaje de Árabe, que combina lecciones interactivas, actividades orales y tecnología en el aula.",
+        fr: "Développeur du Système d'Apprentissage Interactif de l'Arabe, alliant leçons interactives, activités orales et technologie en classe.",
+        tr: "Etkileşimli dersleri, konuşma etkinliklerini ve sınıf teknolojisini bir araya getiren İnteraktif Arapça Öğrenme Sistemi'nin geliştiricisi.",
+        ko: "인터랙티브 레슨, 말하기 활동, 교실 기술을 결합한 '대화형 아랍어 학습 시스템'의 개발자.",
+        ja: "インタラクティブなレッスン、スピーキング活動、教室テクノロジーを組み合わせた「アラビア語対話型学習システム」の開発者。",
+        id: "Pengembang Sistem Pembelajaran Interaktif Bahasa Arab — memadukan pelajaran interaktif, aktivitas berbicara, dan teknologi kelas."
       }
     },
     {
@@ -435,15 +435,15 @@ const CV_DATA = {
         id: "Penjaminan Mutu dan Manajemen Proyek Pendidikan"
       },
       description: {
-        en: "Experience in quality assurance and educational accreditation, with advanced training in leadership, strategic planning, and project management completed with excellence.",
-        ar: "خبرة في ضمان الجودة واعتماد التعليم، وتأهيل متقدم في القيادة والتخطيط الاستراتيجي وإدارة المشروعات أُنجز بتقدير امتياز.",
-        zh: "拥有质量保障与教育认证经验，并以优异成绩完成领导力、战略规划和项目管理方面的高级培训。",
-        es: "Experiencia en garantía de calidad y acreditación educativa, con formación avanzada en liderazgo, planificación estratégica y gestión de proyectos completada con excelencia.",
-        fr: "Expérience en assurance qualité et accréditation éducative, avec une formation avancée en leadership, planification stratégique et gestion de projets achevée avec excellence.",
-        tr: "Kalite güvencesi ve eğitim akreditasyonu deneyimi; liderlik, stratejik planlama ve proje yönetiminde üstün başarıyla tamamlanmış ileri eğitim.",
-        ko: "품질보증 및 교육 인증 경험과 우수 성적으로 이수한 리더십, 전략 기획, 프로젝트 관리 고급 연수.",
-        ja: "品質保証と教育認証の経験に加え、リーダーシップ、戦略計画、プロジェクトマネジメントの上級研修を優秀な成績で修了。",
-        id: "Pengalaman dalam penjaminan mutu dan akreditasi pendidikan, dengan pelatihan lanjutan dalam kepemimpinan, perencanaan strategis, dan manajemen proyek yang diselesaikan dengan predikat unggul."
+        en: "Experience in quality assurance and educational accreditation, with professional training in leadership, strategic planning, and project management.",
+        ar: "خبرة في ضمان الجودة واعتماد التعليم، وتأهيل مهني في القيادة والتخطيط الاستراتيجي وإدارة المشروعات.",
+        zh: "拥有质量保障与教育认证经验，并接受了领导力、战略规划和项目管理方面的专业培训。",
+        es: "Experiencia en garantía de calidad y acreditación educativa, con formación profesional en liderazgo, planificación estratégica y gestión de proyectos.",
+        fr: "Expérience en assurance qualité et accréditation éducative, avec une formation professionnelle en leadership, planification stratégique et gestion de projets.",
+        tr: "Kalite güvencesi ve eğitim akreditasyonu deneyimi; liderlik, stratejik planlama ve proje yönetiminde mesleki eğitim.",
+        ko: "품질보증 및 교육 인증 경험과 리더십, 전략 기획, 프로젝트 관리 분야의 전문 연수.",
+        ja: "品質保証と教育認証の経験に加え、リーダーシップ、戦略計画、プロジェクトマネジメントに関する専門研修。",
+        id: "Pengalaman dalam penjaminan mutu dan akreditasi pendidikan, dengan pelatihan profesional dalam kepemimpinan, perencanaan strategis, dan manajemen proyek."
       }
     }
   ],
@@ -467,15 +467,15 @@ const CV_DATA = {
         id: "Penulis Paket Pelatihan «Kompas Guru»"
       },
       description: {
-        en: "A ten-unit professional training package for teachers of Arabic to non-native speakers, written from real classroom practice and drawing on more than ten years of experience, and addressed to teachers at every stage, from their first lesson onward.",
-        ar: "حقيبة تدريبية مهنية من عشر وحدات لمعلّمي العربية للناطقين بغيرها، مؤلَّفة من واقع الممارسة الصفية وبناءً على خبرة تمتدّ لأكثر من عشر سنوات، وتخاطب المعلّم في كل مراحله من درسه الأول فصاعدًا.",
-        zh: "一套面向非母语阿拉伯语教师的十单元专业培训包，源于真实的课堂实践，并建立在十余年教学经验之上，适用于从第一堂课起各个阶段的教师。",
-        es: "Un paquete de formación profesional de diez unidades para profesores de árabe para no nativos, escrito desde la práctica real en el aula y apoyado en más de diez años de experiencia, dirigido a docentes en todas las etapas, desde su primera clase en adelante.",
-        fr: "Un programme de formation professionnelle en dix unités destiné aux enseignants d'arabe pour non-natifs, écrit à partir de la pratique réelle en classe et fort de plus de dix ans d'expérience, adressé aux enseignants à toutes les étapes, dès leur premier cours.",
-        tr: "Ana dili Arapça olmayanlara Arapça öğreten öğretmenler için, gerçek sınıf pratiğinden yazılmış ve on yılı aşkın deneyime dayanan, ilk dersinden itibaren her aşamadaki öğretmene hitap eden on ünitelik profesyonel eğitim paketi.",
-        ko: "비원어민 대상 아랍어 교사를 위한 10개 단원의 전문 연수 패키지로, 실제 교실 경험을 바탕으로 10년 이상의 경력을 담아 집필되었으며, 첫 수업부터 모든 단계의 교사에게 맞춘 내용입니다.",
-        ja: "非母語話者向けアラビア語教師のための全10ユニットの専門研修パッケージ。実際の教室実践から執筆され、10年以上の経験に基づいており、初めての授業からあらゆる段階の教師に向けた内容です。",
-        id: "Paket pelatihan profesional sepuluh unit untuk guru bahasa Arab bagi penutur non-native, ditulis dari praktik nyata di kelas dan berdasarkan pengalaman lebih dari sepuluh tahun, ditujukan bagi guru di semua tahap, sejak pelajaran pertama mereka."
+        en: "A ten-unit professional training package for teachers of Arabic to non-native speakers, grounded in classroom practice and experience in teaching Arabic to non-native speakers.",
+        ar: "حقيبة تدريبية مهنية من عشر وحدات لمعلّمي العربية للناطقين بغيرها، تستند إلى الممارسة الصفية وخبرة تدريس العربية للناطقين بغيرها.",
+        zh: "一套面向非母语阿拉伯语教师的十单元专业培训包，立足于课堂实践与非母语阿拉伯语教学经验。",
+        es: "Un paquete de formación profesional de diez unidades para profesores de árabe para no nativos, basado en la práctica en el aula y en la experiencia de enseñanza del árabe a no nativos.",
+        fr: "Un programme de formation professionnelle en dix unités destiné aux enseignants d'arabe pour non-natifs, fondé sur la pratique en classe et l'expérience de l'enseignement de l'arabe aux non-natifs.",
+        tr: "Ana dili Arapça olmayanlara Arapça öğreten öğretmenler için, sınıf pratiğine ve ana dili Arapça olmayanlara Arapça öğretimi deneyimine dayanan on ünitelik profesyonel eğitim paketi.",
+        ko: "비원어민 대상 아랍어 교사를 위한 10개 단원의 전문 연수 패키지로, 교실 실천과 비원어민 대상 아랍어 교육 경험에 기반합니다.",
+        ja: "非母語話者向けアラビア語教師のための全10ユニットの専門研修パッケージ。教室実践と非母語話者へのアラビア語指導経験に基づいています。",
+        id: "Paket pelatihan profesional sepuluh unit untuk guru bahasa Arab bagi penutur non-native, berdasarkan praktik di kelas dan pengalaman mengajar bahasa Arab kepada penutur non-native."
       }
     },
     {
@@ -575,15 +575,15 @@ const CV_DATA = {
         id: "Tiongkok"
       },
       summary: {
-        en: "Teaching Arabic as a Foreign Language to international, non-native learners in China, with an emphasis on learner-centered course design. Combines communicative teaching methods with purpose-built interactive materials to make language acquisition practical and engaging rather than purely theoretical.",
-        ar: "أدرّس اللغة العربية كلغة أجنبية لمتعلمين دوليين غير ناطقين بها في الصين، مع التركيز على تصميم المقررات وفق احتياجات المتعلم، وأجمع في هذا الدور بين أساليب التدريس التواصلية ومواد تفاعلية مُعدّة خصيصًا لجعل اكتساب اللغة تجربة عملية وجذابة لا مجرد تمرين نظري.",
-        zh: "在中国为国际非母语学习者教授阿拉伯语作为外语，注重以学习者为中心的课程设计。将交际教学法与专门开发的互动教材相结合，使语言习得成为实用而有吸引力的体验，而非单纯的理论训练。",
-        es: "Enseñanza de árabe como lengua extranjera a estudiantes internacionales no nativos en China, con énfasis en un diseño de curso centrado en el alumno. Combina métodos de enseñanza comunicativa con materiales interactivos diseñados a medida para que la adquisición del idioma sea práctica y motivadora, no meramente teórica.",
-        fr: "Enseignement de l'arabe langue étrangère à des apprenants internationaux non natifs en Chine, avec un accent sur une conception de cours centrée sur l'apprenant. Allie des méthodes d'enseignement communicatives à des supports interactifs conçus sur mesure pour rendre l'acquisition de la langue concrète et engageante plutôt que purement théorique.",
-        tr: "Çin'de uluslararası, ana dili Arapça olmayan öğrencilere yabancı dil olarak Arapça öğretimi; öğrenci merkezli ders tasarımına özel önem verilmektedir. İletişimsel öğretim yöntemlerini, amaca özel hazırlanmış etkileşimli materyallerle birleştirerek dil edinimini salt teorik bir alıştırma olmaktan çıkarıp pratik ve ilgi çekici hale getirir.",
-        ko: "중국에서 비원어민 국제 학습자를 대상으로 아랍어를 외국어로 가르치며, 학습자 중심의 강의 설계를 중시합니다. 의사소통 중심 교수법과 목적에 맞게 제작된 상호작용형 교재를 결합해 언어 습득을 단순한 이론 학습이 아닌 실용적이고 몰입감 있는 경험으로 만듭니다.",
-        ja: "中国において、非母語話者である国際的な学習者を対象に外国語としてのアラビア語を指導。学習者中心のコース設計を重視し、コミュニカティブな教授法と、目的に応じて独自に開発した双方向型教材を組み合わせることで、言語習得を単なる理論的な練習ではなく、実践的で魅力的な体験にしている。",
-        id: "Mengajar bahasa Arab sebagai bahasa asing kepada pelajar internasional non-native di Tiongkok, dengan penekanan pada desain kursus yang berpusat pada pelajar. Memadukan metode pengajaran komunikatif dengan materi interaktif yang dirancang khusus agar pemerolehan bahasa terasa praktis dan menarik, bukan sekadar latihan teoretis."
+        en: "Teaching Arabic as a Foreign Language to international, non-native learners in China, with an emphasis on learner-centered course design. Combines communicative teaching methods with purpose-built interactive materials, with a focus on communication and practical language use.",
+        ar: "أدرّس اللغة العربية كلغة أجنبية لمتعلمين دوليين غير ناطقين بها في الصين، مع التركيز على تصميم المقررات وفق احتياجات المتعلم، وأجمع في هذا الدور بين أساليب التدريس التواصلية ومواد تفاعلية مُعدّة خصيصًا، مع التركيز على التواصل والتطبيق العملي للغة.",
+        zh: "在中国为国际非母语学习者教授阿拉伯语作为外语，注重以学习者为中心的课程设计。将交际教学法与专门开发的互动教材相结合，注重语言的交流与实际运用。",
+        es: "Enseñanza de árabe como lengua extranjera a estudiantes internacionales no nativos en China, con énfasis en un diseño de curso centrado en el alumno. Combina métodos de enseñanza comunicativa con materiales interactivos diseñados a medida, con énfasis en la comunicación y el uso práctico del idioma.",
+        fr: "Enseignement de l'arabe langue étrangère à des apprenants internationaux non natifs en Chine, avec un accent sur une conception de cours centrée sur l'apprenant. Allie des méthodes d'enseignement communicatives à des supports interactifs conçus sur mesure, en mettant l'accent sur la communication et l'usage pratique de la langue.",
+        tr: "Çin'de uluslararası, ana dili Arapça olmayan öğrencilere yabancı dil olarak Arapça öğretimi; öğrenci merkezli ders tasarımına özel önem verilmektedir. İletişimsel öğretim yöntemlerini amaca özel hazırlanmış etkileşimli materyallerle birleştirir; iletişim ve dilin pratik kullanımına odaklanır.",
+        ko: "중국에서 비원어민 국제 학습자를 대상으로 아랍어를 외국어로 가르치며, 학습자 중심의 강의 설계를 중시합니다. 의사소통 중심 교수법과 목적에 맞게 제작된 상호작용형 교재를 결합하며, 의사소통과 언어의 실제 사용에 중점을 둡니다.",
+        ja: "中国において、非母語話者である国際的な学習者を対象に外国語としてのアラビア語を指導。学習者中心のコース設計を重視し、コミュニカティブな教授法と、目的に応じて独自に開発した双方向型教材を組み合わせ、コミュニケーションと実践的な言語使用に重点を置いている。",
+        id: "Mengajar bahasa Arab sebagai bahasa asing kepada pelajar internasional non-native di Tiongkok, dengan penekanan pada desain kursus yang berpusat pada pelajar. Memadukan metode pengajaran komunikatif dengan materi interaktif yang dirancang khusus, dengan fokus pada komunikasi dan penggunaan bahasa secara praktis."
       },
       responsibilities: {
         en: [
@@ -1039,40 +1039,31 @@ const CV_DATA = {
       },
       achievements: {
         en: [
-          "Participation in quality assurance and educational accreditation work in 2015.",
-          "Recorded by the school as excellent in conduct and performance."
+          "Participation in quality assurance and educational accreditation work in 2015."
         ],
         ar: [
-          "المشاركة في أعمال ضمان الجودة واعتماد التعليم عام 2015.",
-          "وصف شهادة الخبرة السلوك والأداء بالامتياز."
+          "المشاركة في أعمال ضمان الجودة واعتماد التعليم عام 2015."
         ],
         zh: [
-          "2015年参与质量保障与教育认证工作。",
-          "学校证明其品行与工作表现优秀。"
+          "2015年参与质量保障与教育认证工作。"
         ],
         es: [
-          "Participación en trabajos de garantía de calidad y acreditación educativa en 2015.",
-          "La escuela registró una conducta y un desempeño excelentes."
+          "Participación en trabajos de garantía de calidad y acreditación educativa en 2015."
         ],
         fr: [
-          "Participation aux travaux d’assurance qualité et d’accréditation éducative en 2015.",
-          "L’école a attesté une conduite et des performances excellentes."
+          "Participation aux travaux d’assurance qualité et d’accréditation éducative en 2015."
         ],
         tr: [
-          "2015 yılında kalite güvencesi ve eğitim akreditasyonu çalışmalarına katılım.",
-          "Okul tarafından davranış ve performansı üstün olarak belgelendi."
+          "2015 yılında kalite güvencesi ve eğitim akreditasyonu çalışmalarına katılım."
         ],
         ko: [
-          "2015년 품질보증 및 교육 인증 업무에 참여했습니다.",
-          "학교로부터 우수한 품행과 업무 성과를 확인받았습니다."
+          "2015년 품질보증 및 교육 인증 업무에 참여했습니다."
         ],
         ja: [
-          "2015年に品質保証と教育認証の業務に参加した。",
-          "学校により優れた勤務態度と業績が証明された。"
+          "2015年に品質保証と教育認証の業務に参加した。"
         ],
         id: [
-          "Partisipasi dalam pekerjaan penjaminan mutu dan akreditasi pendidikan pada 2015.",
-          "Dicatat oleh sekolah sebagai unggul dalam perilaku dan kinerja."
+          "Partisipasi dalam pekerjaan penjaminan mutu dan akreditasi pendidikan pada 2015."
         ]
       },
       skills: {
@@ -1238,39 +1229,30 @@ const CV_DATA = {
       },
       achievements: {
         en: [
-          "Recorded by Business Compaq as excellent in conduct and performance.",
           "Developed a visual-communication foundation later applied to educational media."
         ],
         ar: [
-          "وصفت شهادة الشركة السلوك والأداء بالامتياز.",
           "بناء أساس في التواصل البصري طُبّق لاحقًا في الوسائط التعليمية."
         ],
         zh: [
-          "Business Compaq 证明其品行与工作表现优秀。",
           "奠定了后来应用于教育媒体的视觉传达基础。"
         ],
         es: [
-          "Business Compaq registró una conducta y un desempeño excelentes.",
           "Desarrolló una base de comunicación visual aplicada posteriormente a los medios educativos."
         ],
         fr: [
-          "Business Compaq a attesté une conduite et des performances excellentes.",
           "A développé une base en communication visuelle appliquée ensuite aux médias éducatifs."
         ],
         tr: [
-          "Business Compaq tarafından davranış ve performansı üstün olarak belgelendi.",
           "Daha sonra eğitim medyasına uygulanan bir görsel iletişim temeli geliştirdi."
         ],
         ko: [
-          "Business Compaq로부터 우수한 품행과 업무 성과를 확인받았습니다.",
           "이후 교육 미디어에 적용된 시각 커뮤니케이션의 토대를 마련했습니다."
         ],
         ja: [
-          "Business Compaqにより優れた勤務態度と業績が証明された。",
           "後に教育メディアへ応用されるビジュアルコミュニケーションの基礎を築いた。"
         ],
         id: [
-          "Dicatat oleh Business Compaq sebagai unggul dalam perilaku dan kinerja.",
           "Membangun fondasi komunikasi visual yang kemudian diterapkan pada media pendidikan."
         ]
       },
@@ -1844,15 +1826,15 @@ const CV_DATA = {
         id: "Pelatihan Profesional"
       },
       description: {
-        en: "A 320-hour advanced professional training program in Arabic language pedagogy, completed in 2020–2021; it is not an academic master’s degree.",
-        ar: "برنامج تدريب مهني متقدم من 320 ساعة في تعليم اللغة العربية، أُنجز في 2020–2021، وليس درجة ماجستير أكاديمية.",
-        zh: "320学时阿拉伯语教学法高级专业培训课程，于2020–2021年完成；并非学术硕士学位。",
-        es: "Programa avanzado de formación profesional de 320 horas en pedagogía de la lengua árabe, completado en 2020–2021; no es un máster académico.",
-        fr: "Programme avancé de formation professionnelle de 320 heures en pédagogie de la langue arabe, achevé en 2020–2021 ; il ne s’agit pas d’un master académique.",
-        tr: "2020–2021 yıllarında tamamlanan, Arapça dil pedagojisinde 320 saatlik ileri mesleki eğitim programı; akademik yüksek lisans derecesi değildir.",
-        ko: "2020–2021년에 이수한 320시간 아랍어 교수법 고급 전문 연수 과정이며, 학술 석사 학위는 아닙니다.",
-        ja: "2020–2021年に修了した、アラビア語教授法に関する320時間の上級専門研修課程であり、学術的な修士号ではない。",
-        id: "Program pelatihan profesional lanjutan 320 jam dalam pedagogi bahasa Arab, diselesaikan pada 2020–2021; bukan gelar master akademik."
+        en: "A 320-hour professional training program in Arabic language pedagogy, completed in 2020–2021; it is not an academic master’s degree.",
+        ar: "برنامج تدريب مهني من 320 ساعة في تعليم اللغة العربية، أُنجز في 2020–2021، وليس درجة ماجستير أكاديمية.",
+        zh: "320学时阿拉伯语教学法专业培训课程，于2020–2021年完成；并非学术硕士学位。",
+        es: "Programa de formación profesional de 320 horas en pedagogía de la lengua árabe, completado en 2020–2021; no es un máster académico.",
+        fr: "Programme de formation professionnelle de 320 heures en pédagogie de la langue arabe, achevé en 2020–2021 ; il ne s’agit pas d’un master académique.",
+        tr: "2020–2021 yıllarında tamamlanan, Arapça dil pedagojisinde 320 saatlik mesleki eğitim programı; akademik yüksek lisans derecesi değildir.",
+        ko: "2020–2021년에 이수한 320시간 아랍어 교수법 전문 연수 과정이며, 학술 석사 학위는 아닙니다.",
+        ja: "2020–2021年に修了した、アラビア語教授法に関する320時間の専門研修課程であり、学術的な修士号ではない。",
+        id: "Program pelatihan profesional 320 jam dalam pedagogi bahasa Arab, diselesaikan pada 2020–2021; bukan gelar master akademik."
       }
     },
     {
@@ -1903,15 +1885,15 @@ const CV_DATA = {
         id: "Pelatihan Profesional"
       },
       description: {
-        en: "One integrated 48-hour professional pathway completed with excellence from January to March 2017, with completion and endorsement certificates from the three institutions named above; it is not an academic MBA degree.",
-        ar: "مسار مهني واحد متكامل من 48 ساعة أُنجز بتقدير امتياز من يناير إلى مارس 2017، بشهادات إتمام واعتماد من الجهات الثلاث المذكورة، وليس درجة ماجستير أكاديمية في إدارة الأعمال.",
-        zh: "2017年1月至3月以优异成绩完成的一项48学时综合专业课程，并获得上述三家机构颁发的结业与认证证书；并非学术工商管理硕士学位。",
-        es: "Itinerario profesional integrado de 48 horas, completado con excelencia de enero a marzo de 2017, con certificados de finalización y aval de las tres instituciones citadas; no es un MBA académico.",
-        fr: "Parcours professionnel intégré de 48 heures, achevé avec excellence de janvier à mars 2017, avec certificats d’achèvement et d’accréditation des trois institutions citées ; il ne s’agit pas d’un MBA académique.",
-        tr: "Ocak–Mart 2017 arasında üstün başarıyla tamamlanan, yukarıda adı geçen üç kurumdan tamamlama ve onay belgelerine sahip 48 saatlik bütünleşik mesleki program; akademik MBA derecesi değildir.",
-        ko: "2017년 1월부터 3월까지 우수 성적으로 이수한 48시간 통합 전문 과정으로, 위에 명시된 세 기관의 수료 및 인증서를 받았으며 학술 MBA 학위는 아닙니다.",
-        ja: "2017年1月から3月にかけて優秀な成績で修了した48時間の統合専門課程で、上記3機関から修了・認定証を受けた。学術的なMBA学位ではない。",
-        id: "Jalur profesional terpadu 48 jam yang diselesaikan dengan predikat unggul dari Januari hingga Maret 2017, dengan sertifikat penyelesaian dan pengesahan dari tiga institusi tersebut; bukan gelar MBA akademik."
+        en: "One integrated 48-hour professional pathway, from January to March 2017, covering leadership, strategic planning, marketing, project management, human resources, and financial management; it is not an academic MBA degree.",
+        ar: "مسار مهني واحد متكامل من 48 ساعة، من يناير إلى مارس 2017، في القيادة والتخطيط الاستراتيجي والتسويق وإدارة المشروعات والموارد البشرية والإدارة المالية، وليس درجة ماجستير أكاديمية في إدارة الأعمال.",
+        zh: "2017年1月至3月的一项48学时综合专业课程，涵盖领导力、战略规划、市场营销、项目管理、人力资源与财务管理；并非学术工商管理硕士学位。",
+        es: "Itinerario profesional integrado de 48 horas, de enero a marzo de 2017, en liderazgo, planificación estratégica, marketing, gestión de proyectos, recursos humanos y gestión financiera; no es un MBA académico.",
+        fr: "Parcours professionnel intégré de 48 heures, de janvier à mars 2017, en leadership, planification stratégique, marketing, gestion de projets, ressources humaines et gestion financière ; il ne s’agit pas d’un MBA académique.",
+        tr: "Ocak–Mart 2017 arasında, liderlik, stratejik planlama, pazarlama, proje yönetimi, insan kaynakları ve finansal yönetimi kapsayan 48 saatlik bütünleşik mesleki program; akademik MBA derecesi değildir.",
+        ko: "2017년 1월부터 3월까지의 48시간 통합 전문 과정으로, 리더십, 전략 기획, 마케팅, 프로젝트 관리, 인적 자원, 재무 관리를 다루며 학술 MBA 학위는 아닙니다.",
+        ja: "2017年1月から3月にかけての48時間の統合専門課程で、リーダーシップ、戦略計画、マーケティング、プロジェクトマネジメント、人事、財務管理を扱う。学術的なMBA学位ではない。",
+        id: "Jalur profesional terpadu 48 jam, dari Januari hingga Maret 2017, mencakup kepemimpinan, perencanaan strategis, pemasaran, manajemen proyek, sumber daya manusia, dan manajemen keuangan; bukan gelar MBA akademik."
       },
       courses: {
         en: [
