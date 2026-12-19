@@ -8,7 +8,7 @@
     "description": "Offline-first multilingual academic portfolio for an Arabic language educator. Nine complete languages, right-to-left and left-to-right, no frameworks and no runtime network dependency.",
     "version": "1.0.0",
     "created": "2026-01-01",
-    "updated": "2026-08-24",
+    "updated": "2026-12-19",
     "status": "Published"
   },
   "owner": {
@@ -174,10 +174,10 @@
   },
   "integrity": {
     "algorithm": "sha256",
-    "generated": "2026-08-24",
+    "generated": "2026-12-19",
     "fileCount": 25,
-    "totalBytes": 807798,
-    "combined": "de2c5463f9622a016751e4a66d00caf0af31b9be45c68073f5266c54839fd8b5",
+    "totalBytes": 830376,
+    "combined": "d9d428591e0ed9eb0d15ec45512de6f24273b16164498d1a459d4cb116640875",
     "combinedNote": "sha256 over 'path\\0digest\\n' for every file, in the order listed.",
     "groups": {
       "markup": [
@@ -235,13 +235,13 @@
         "group": "scripts"
       },
       "js/data.js": {
-        "sha256": "e12c9d59dd82cc725a92eed3481f0552e83d7c8fc29cca2c204345a01dd3c01a",
-        "bytes": 116185,
+        "sha256": "274a8a2caf9a2a0734a9922f6fe6fd490f7d11202e2ef18c9f37d6dea8e09332",
+        "bytes": 138333,
         "group": "scripts"
       },
       "js/translations.js": {
-        "sha256": "337590fa6cc94bc44f952eacb1a9e41e78ccd204a03a49bb36781a7eb36c3d90",
-        "bytes": 27231,
+        "sha256": "8db63f5d8c72015b426673eb92b092f600c830cd6ea1ac6306776f4176106fb1",
+        "bytes": 27661,
         "group": "scripts"
       },
       "assets/images/profile.jpg": {
