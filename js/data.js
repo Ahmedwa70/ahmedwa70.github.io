@@ -529,32 +529,6 @@ const CV_DATA = {
         ja: "2015年、品質保証と教育認証への参加により、シナイ私立学校から感謝・表彰状を受けた。",
         id: "Menerima sertifikat penghargaan dari Sekolah Swasta Sinai pada 2015 atas partisipasinya dalam penjaminan mutu dan akreditasi pendidikan."
       }
-    },
-    {
-      id: "ach-project",
-      icon: "culture",
-      title: {
-        en: "Graduation Project Completed with Excellence",
-        ar: "مشروع تخرج بتقدير امتياز",
-        zh: "毕业设计获优异成绩",
-        es: "Proyecto de Graduación con Excelencia",
-        fr: "Projet de Fin d’Études avec Excellence",
-        tr: "Üstün Başarıyla Tamamlanan Mezuniyet Projesi",
-        ko: "우수 성적으로 이수한 졸업 프로젝트",
-        ja: "優秀な成績で修了した卒業プロジェクト",
-        id: "Proyek Kelulusan dengan Predikat Unggul"
-      },
-      description: {
-        en: "Honored by the Faculty of Industrial Education for an evacuated-tube solar heater project, completed with an excellent grade in 2013.",
-        ar: "كرّمته كلية التعليم الصناعي عن مشروع السخان الشمسي ذي الأنابيب المفرغة، الذي أُنجز بتقدير امتياز عام 2013.",
-        zh: "2013年，真空管太阳能热水器毕业设计获优异成绩，并受到工业教育学院表彰。",
-        es: "Fue distinguido por la Facultad de Educación Industrial por un proyecto de calentador solar de tubos de vacío, completado con excelencia en 2013.",
-        fr: "Distingué par la Faculté d’Enseignement Industriel pour un projet de chauffe-eau solaire à tubes sous vide, achevé avec excellence en 2013.",
-        tr: "2013 yılında üstün başarıyla tamamlanan vakum tüplü güneş ısıtıcısı projesi nedeniyle Endüstriyel Eğitim Fakültesi tarafından takdir edildi.",
-        ko: "2013년 진공관 태양열 온수기 프로젝트를 우수 성적으로 완성하여 산업교육학부의 표창을 받았습니다.",
-        ja: "2013年、真空管式太陽熱温水器プロジェクトを優秀な成績で完成し、産業教育学部から表彰を受けた。",
-        id: "Dihargai oleh Fakultas Pendidikan Industri atas proyek pemanas air tenaga surya tabung vakum yang diselesaikan dengan predikat unggul pada 2013."
-      }
     }
   ],
 
@@ -1794,26 +1768,26 @@ const CV_DATA = {
         id: "Mesir"
       },
       degree: {
-        en: "Bachelor of Industrial Education — Precision Instrument Technology",
-        ar: "بكالوريوس التعليم الصناعي — تكنولوجيا الأجهزة الدقيقة",
-        zh: "工业教育学士——精密仪器技术",
-        es: "Licenciatura en Educación Industrial — Tecnología de Instrumentos de Precisión",
-        fr: "Licence en Enseignement Industriel — Technologie des Instruments de Précision",
-        tr: "Endüstriyel Eğitim Lisansı — Hassas Cihaz Teknolojisi",
-        ko: "산업교육 학사 — 정밀기기 기술",
-        ja: "産業教育学士 — 精密機器技術",
-        id: "Sarjana Pendidikan Industri — Teknologi Instrumen Presisi"
+        en: "Bachelor of Science and Education — Industrial Education Division",
+        ar: "بكالوريوس العلوم والتربية — شعبة تعليم صناعي",
+        zh: "理学与教育学士——工业教育方向",
+        es: "Licenciatura en Ciencias y Educación — División de Educación Industrial",
+        fr: "Licence en Sciences et Éducation — Division de l’Enseignement Industriel",
+        tr: "Fen ve Eğitim Bilimleri Lisansı — Endüstriyel Eğitim Bölümü",
+        ko: "이학 및 교육학 학사 — 산업교육 전공",
+        ja: "理学・教育学学士 — 産業教育専攻",
+        id: "Sarjana Sains dan Pendidikan — Divisi Pendidikan Industri"
       },
       description: {
-        en: "January 2013. Overall grade: Good (70.09%). Graduation project: Excellent — an evacuated-tube solar heater, honored by the faculty.",
-        ar: "يناير 2013. التقدير العام: جيد (70.09٪). مشروع التخرج: امتياز — السخان الشمسي ذو الأنابيب المفرغة، وكرّمته الكلية.",
-        zh: "2013年1月。总评：良好（70.09%）。毕业设计：优秀——真空管太阳能热水器，并获学院表彰。",
-        es: "Enero de 2013. Calificación general: Bien (70,09 %). Proyecto de graduación: Excelente — un calentador solar de tubos de vacío, distinguido por la facultad.",
-        fr: "Janvier 2013. Mention générale : Bien (70,09 %). Projet de fin d’études : Excellent — un chauffe-eau solaire à tubes sous vide, distingué par la faculté.",
-        tr: "Ocak 2013. Genel başarı: İyi (%70,09). Mezuniyet projesi: Üstün başarı — fakülte tarafından takdir edilen vakum tüplü güneş ısıtıcısı.",
-        ko: "2013년 1월. 전체 성적: 양호(70.09%). 졸업 프로젝트: 우수 — 진공관 태양열 온수기로 학부 표창을 받았습니다.",
-        ja: "2013年1月。総合評価：良（70.09%）。卒業プロジェクト：優秀——真空管式太陽熱温水器で、学部から表彰を受けた。",
-        id: "Januari 2013. Nilai keseluruhan: Baik (70,09%). Proyek kelulusan: Unggul — pemanas air tenaga surya tabung vakum yang dihargai fakultas."
+        en: "Precision Instrument Technology, January 2013.",
+        ar: "تكنولوجيا الأجهزة الدقيقة، يناير 2013.",
+        zh: "精密仪器技术，2013年1月。",
+        es: "Tecnología de Instrumentos de Precisión, enero de 2013.",
+        fr: "Technologie des Instruments de Précision, janvier 2013.",
+        tr: "Hassas Cihaz Teknolojisi, Ocak 2013.",
+        ko: "정밀기기 기술, 2013년 1월.",
+        ja: "精密機器技術、2013年1月。",
+        id: "Teknologi Instrumen Presisi, Januari 2013."
       }
     }
   ],
