@@ -508,26 +508,26 @@ const CV_DATA = {
       id: "ach-quality",
       icon: "certificate",
       title: {
-        en: "Recognized for Quality Assurance & Educational Accreditation",
-        ar: "تقدير في ضمان الجودة واعتماد التعليم",
-        zh: "质量保障与教育认证表彰",
-        es: "Reconocimiento en Garantía de Calidad y Acreditación Educativa",
-        fr: "Reconnaissance en Assurance Qualité et Accréditation Éducative",
-        tr: "Kalite Güvencesi ve Eğitim Akreditasyonunda Takdir",
-        ko: "품질보증 및 교육 인증 공로 표창",
-        ja: "品質保証・教育認証における表彰",
-        id: "Penghargaan Penjaminan Mutu dan Akreditasi Pendidikan"
+        en: "Contribution to Quality Assurance & Educational Accreditation",
+        ar: "إسهام في ضمان الجودة واعتماد التعليم",
+        zh: "质量保障与教育认证工作参与",
+        es: "Contribución a la Garantía de Calidad y la Acreditación Educativa",
+        fr: "Contribution à l’Assurance Qualité et à l’Accréditation Éducative",
+        tr: "Kalite Güvencesi ve Eğitim Akreditasyonuna Katkı",
+        ko: "품질보증 및 교육 인증 기여",
+        ja: "品質保証・教育認証への貢献",
+        id: "Kontribusi dalam Penjaminan Mutu dan Akreditasi Pendidikan"
       },
       description: {
-        en: "Received a certificate of appreciation from Sinai Private School in 2015 for participation in quality assurance and educational accreditation work.",
-        ar: "نال شهادة شكر وتقدير من مدرسة سيناء الخاصة عام 2015 لمشاركته في أعمال ضمان الجودة واعتماد التعليم.",
-        zh: "2015年因参与质量保障与教育认证工作，获西奈私立学校颁发的感谢与表彰证书。",
-        es: "Recibió un certificado de reconocimiento de la Escuela Privada Sinaí en 2015 por su participación en trabajos de garantía de calidad y acreditación educativa.",
-        fr: "A reçu en 2015 un certificat de reconnaissance de l’École Privée Sinaï pour sa participation aux travaux d’assurance qualité et d’accréditation éducative.",
-        tr: "2015 yılında kalite güvencesi ve eğitim akreditasyonu çalışmalarına katılımı nedeniyle Sina Özel Okulu’ndan teşekkür ve takdir belgesi aldı.",
-        ko: "2015년 품질보증 및 교육 인증 업무 참여 공로로 시나이 사립학교로부터 감사·표창장을 받았습니다.",
-        ja: "2015年、品質保証と教育認証への参加により、シナイ私立学校から感謝・表彰状を受けた。",
-        id: "Menerima sertifikat penghargaan dari Sekolah Swasta Sinai pada 2015 atas partisipasinya dalam penjaminan mutu dan akreditasi pendidikan."
+        en: "Participation in quality assurance and educational accreditation work at Sinai Private School in 2015.",
+        ar: "مشاركة في أعمال ضمان الجودة واعتماد التعليم بمدرسة سيناء الخاصة عام 2015.",
+        zh: "2015年在西奈私立学校参与质量保障与教育认证工作。",
+        es: "Participación en trabajos de garantía de calidad y acreditación educativa en la Escuela Privada Sinaí en 2015.",
+        fr: "Participation aux travaux d’assurance qualité et d’accréditation éducative à l’École Privée Sinaï en 2015.",
+        tr: "2015 yılında Sina Özel Okulu’nda kalite güvencesi ve eğitim akreditasyonu çalışmalarına katılım.",
+        ko: "2015년 시나이 사립학교의 품질보증 및 교육 인증 업무에 참여했습니다.",
+        ja: "2015年にシナイ私立学校で品質保証と教育認証の業務に参加した。",
+        id: "Partisipasi dalam pekerjaan penjaminan mutu dan akreditasi pendidikan di Sekolah Swasta Sinai pada 2015."
       }
     }
   ],
@@ -971,15 +971,15 @@ const CV_DATA = {
         id: "Al-Arish, Mesir"
       },
       summary: {
-        en: "Taught computing and Arabic at Sinai Private School from 9 June 2014 to 9 June 2016, while participating in quality assurance and educational accreditation work. The school recorded excellent conduct and performance and issued a certificate of appreciation in 2015.",
-        ar: "درّست الحاسب الآلي واللغة العربية في مدرسة سيناء الخاصة من 9 يونيو 2014 إلى 9 يونيو 2016، وشاركت في أعمال ضمان الجودة واعتماد التعليم. ووصفت شهادة الخبرة السلوك والأداء بالامتياز، ومنحتني المدرسة شهادة شكر وتقدير عام 2015.",
-        zh: "2014年6月9日至2016年6月9日在西奈私立学校教授计算机与阿拉伯语，并参与质量保障与教育认证工作。学校证明其品行与工作表现优秀，并于2015年颁发感谢与表彰证书。",
-        es: "Enseñó informática y árabe en la Escuela Privada Sinaí del 9 de junio de 2014 al 9 de junio de 2016, participando además en trabajos de garantía de calidad y acreditación educativa. La escuela registró una conducta y un desempeño excelentes y le otorgó un certificado de reconocimiento en 2015.",
-        fr: "A enseigné l’informatique et l’arabe à l’École Privée Sinaï du 9 juin 2014 au 9 juin 2016, tout en participant aux travaux d’assurance qualité et d’accréditation éducative. L’école a attesté une conduite et des performances excellentes et lui a décerné un certificat de reconnaissance en 2015.",
-        tr: "9 Haziran 2014 ile 9 Haziran 2016 arasında Sina Özel Okulu’nda bilgisayar ve Arapça öğretti; ayrıca kalite güvencesi ve eğitim akreditasyonu çalışmalarına katıldı. Okul, davranış ve performansını üstün olarak belgeledi ve 2015 yılında kendisine teşekkür ve takdir belgesi verdi.",
-        ko: "2014년 6월 9일부터 2016년 6월 9일까지 시나이 사립학교에서 컴퓨터와 아랍어를 가르치고 품질보증 및 교육 인증 업무에 참여했습니다. 학교는 우수한 품행과 업무 성과를 확인하고 2015년 감사·표창장을 수여했습니다.",
-        ja: "2014年6月9日から2016年6月9日までシナイ私立学校でコンピュータとアラビア語を指導し、品質保証と教育認証の業務にも参加した。学校は優れた勤務態度と業績を証明し、2015年に感謝・表彰状を授与した。",
-        id: "Mengajar komputer dan bahasa Arab di Sekolah Swasta Sinai dari 9 Juni 2014 hingga 9 Juni 2016, sambil berpartisipasi dalam penjaminan mutu dan akreditasi pendidikan. Sekolah mencatat perilaku dan kinerja yang unggul serta memberikan sertifikat penghargaan pada 2015."
+        en: "Taught computing and Arabic at Sinai Private School from 9 June 2014 to 9 June 2016, and participated in quality assurance and educational accreditation work in 2015.",
+        ar: "درّست الحاسب الآلي واللغة العربية في مدرسة سيناء الخاصة من 9 يونيو 2014 إلى 9 يونيو 2016، وشاركت في أعمال ضمان الجودة واعتماد التعليم عام 2015.",
+        zh: "2014年6月9日至2016年6月9日在西奈私立学校教授计算机与阿拉伯语，并于2015年参与质量保障与教育认证工作。",
+        es: "Enseñó informática y árabe en la Escuela Privada Sinaí del 9 de junio de 2014 al 9 de junio de 2016, y participó en trabajos de garantía de calidad y acreditación educativa en 2015.",
+        fr: "A enseigné l’informatique et l’arabe à l’École Privée Sinaï du 9 juin 2014 au 9 juin 2016, et a participé aux travaux d’assurance qualité et d’accréditation éducative en 2015.",
+        tr: "9 Haziran 2014 ile 9 Haziran 2016 arasında Sina Özel Okulu’nda bilgisayar ve Arapça öğretti ve 2015 yılında kalite güvencesi ve eğitim akreditasyonu çalışmalarına katıldı.",
+        ko: "2014년 6월 9일부터 2016년 6월 9일까지 시나이 사립학교에서 컴퓨터와 아랍어를 가르쳤고, 2015년 품질보증 및 교육 인증 업무에 참여했습니다.",
+        ja: "2014年6月9日から2016年6月9日までシナイ私立学校でコンピュータとアラビア語を指導し、2015年に品質保証と教育認証の業務に参加した。",
+        id: "Mengajar komputer dan bahasa Arab di Sekolah Swasta Sinai dari 9 Juni 2014 hingga 9 Juni 2016, dan berpartisipasi dalam pekerjaan penjaminan mutu dan akreditasi pendidikan pada 2015."
       },
       responsibilities: {
         en: [
@@ -1039,39 +1039,39 @@ const CV_DATA = {
       },
       achievements: {
         en: [
-          "Received a 2015 certificate of appreciation for quality assurance and educational accreditation work.",
+          "Participation in quality assurance and educational accreditation work in 2015.",
           "Recorded by the school as excellent in conduct and performance."
         ],
         ar: [
-          "نيل شهادة شكر وتقدير عام 2015 عن المشاركة في ضمان الجودة واعتماد التعليم.",
+          "المشاركة في أعمال ضمان الجودة واعتماد التعليم عام 2015.",
           "وصف شهادة الخبرة السلوك والأداء بالامتياز."
         ],
         zh: [
-          "2015年因质量保障与教育认证工作获感谢与表彰证书。",
+          "2015年参与质量保障与教育认证工作。",
           "学校证明其品行与工作表现优秀。"
         ],
         es: [
-          "Recibió en 2015 un certificado de reconocimiento por su trabajo en garantía de calidad y acreditación educativa.",
+          "Participación en trabajos de garantía de calidad y acreditación educativa en 2015.",
           "La escuela registró una conducta y un desempeño excelentes."
         ],
         fr: [
-          "A reçu en 2015 un certificat de reconnaissance pour ses travaux d’assurance qualité et d’accréditation éducative.",
+          "Participation aux travaux d’assurance qualité et d’accréditation éducative en 2015.",
           "L’école a attesté une conduite et des performances excellentes."
         ],
         tr: [
-          "2015 yılında kalite güvencesi ve eğitim akreditasyonu çalışmaları nedeniyle teşekkür ve takdir belgesi aldı.",
+          "2015 yılında kalite güvencesi ve eğitim akreditasyonu çalışmalarına katılım.",
           "Okul tarafından davranış ve performansı üstün olarak belgelendi."
         ],
         ko: [
-          "2015년 품질보증 및 교육 인증 업무로 감사·표창장을 받았습니다.",
+          "2015년 품질보증 및 교육 인증 업무에 참여했습니다.",
           "학교로부터 우수한 품행과 업무 성과를 확인받았습니다."
         ],
         ja: [
-          "2015年に品質保証と教育認証の業務で感謝・表彰状を受けた。",
+          "2015年に品質保証と教育認証の業務に参加した。",
           "学校により優れた勤務態度と業績が証明された。"
         ],
         id: [
-          "Menerima sertifikat penghargaan pada 2015 atas pekerjaan penjaminan mutu dan akreditasi pendidikan.",
+          "Partisipasi dalam pekerjaan penjaminan mutu dan akreditasi pendidikan pada 2015.",
           "Dicatat oleh sekolah sebagai unggul dalam perilaku dan kinerja."
         ]
       },
