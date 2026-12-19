@@ -542,14 +542,14 @@ const CV_DATA = {
       icon: "language",
       period: "2016 — Present",
       position: {
-        en: "Lecturer in Arabic Language for Non-Native Speakers",
-        ar: "محاضر اللغة العربية للناطقين بغيرها",
+        en: "Teacher of Arabic Language for Non-Native Speakers",
+        ar: "معلّم اللغة العربية للناطقين بغيرها",
         zh: "国际阿拉伯语教师",
         es: "Instructor Internacional de Lengua Árabe",
         fr: "Instructeur International de Langue Arabe",
         tr: "Uluslararası Arapça Dil Eğitmeni",
-        ko: "국제 아랍어 강사",
-        ja: "国際アラビア語講師",
+        ko: "국제 아랍어 교사",
+        ja: "国際アラビア語教師",
         id: "Instruktur Bahasa Arab Internasional"
       },
       organization: {
@@ -629,7 +629,7 @@ const CV_DATA = {
           "Dil öğrenme etkinliklerine teknolojiyi entegre etme."
         ],
         ko: [
-          "듣기, 말하기, 읽기, 쓰기 등 아랍어 능력 교육.",
+          "듣기, 말하기, 읽기, 쓰기 등 아랍어 능력 훈련.",
           "소통과 실제적인 언어 사용을 장려하는 수업 활동 설계.",
           "학습자의 필요와 수준에 맞는 교육 자료 제작.",
           "다양한 문화적·언어적 배경을 가진 학생 지원.",
@@ -790,15 +790,15 @@ const CV_DATA = {
         id: "Al-Arish, Mesir"
       },
       summary: {
-        en: "Provided private Arabic language instruction for young learners, focusing on the four language skills and on building a strong foundation in reading, writing, and communication through one-to-one lessons paced to each learner.",
-        ar: "قدّمت دروسًا خصوصية في اللغة العربية لمتعلّمين صغار السنّ، مع التركيز على المهارات اللغوية الأربع وبناء أساس متين في القراءة والكتابة والتواصل، من خلال دروس فردية تراعي وتيرة كلّ متعلّم.",
-        zh: "为年幼学习者提供阿拉伯语私人教学，注重四项语言技能，通过按每位学习者节奏进行的一对一课程，帮助其打下扎实的阅读、写作与沟通基础。",
-        es: "Impartió clases particulares de árabe a alumnos jóvenes, centradas en las cuatro destrezas lingüísticas y en construir una base sólida de lectura, escritura y comunicación mediante lecciones individuales adaptadas al ritmo de cada estudiante.",
-        fr: "A dispensé des cours particuliers d'arabe à de jeunes apprenants, en mettant l'accent sur les quatre compétences linguistiques et sur la construction de bases solides en lecture, écriture et communication, grâce à des leçons individuelles au rythme de chaque élève.",
-        tr: "Küçük yaştaki öğrencilere özel Arapça dersleri verdi; dört dil becerisine ve her öğrencinin kendi hızında ilerlediği bire bir derslerle güçlü bir okuma, yazma ve iletişim temeli oluşturmaya odaklandı.",
-        ko: "어린 학습자를 대상으로 아랍어 개인 지도를 진행했으며, 네 가지 언어 기능과 학습자 개개인의 속도에 맞춘 일대일 수업을 통해 탄탄한 읽기·쓰기 및 의사소통 기초를 다지는 데 주력했습니다.",
-        ja: "低年齢の学習者を対象にアラビア語の個人指導を実施。四つの言語技能を重視し、学習者一人ひとりのペースに合わせた個別レッスンを通じて、読み書きとコミュニケーションの確かな基礎力の育成に注力した。",
-        id: "Memberikan les privat bahasa Arab untuk pelajar usia dini, dengan fokus pada empat keterampilan berbahasa dan membangun dasar membaca, menulis, dan komunikasi yang kuat melalui pelajaran individual yang disesuaikan dengan kecepatan masing-masing pelajar."
+        en: "Teaching Arabic to young learners in one-to-one lessons, developing listening, speaking, reading, and writing skills according to each learner’s level.",
+        ar: "تدريس اللغة العربية لمتعلّمين صغار السن في دروس فردية، مع تنمية مهارات الاستماع والمحادثة والقراءة والكتابة وفق مستوى كل متعلّم.",
+        zh: "以一对一课程教授年幼学习者阿拉伯语，并根据每位学习者的水平培养听、说、读、写技能。",
+        es: "Enseñanza del árabe a alumnos jóvenes en lecciones individuales, desarrollando las destrezas de comprensión auditiva, expresión oral, lectura y escritura según el nivel de cada estudiante.",
+        fr: "Enseignement de l’arabe à de jeunes apprenants en cours individuels, avec développement des compétences d’écoute, d’expression orale, de lecture et d’écriture selon le niveau de chaque apprenant.",
+        tr: "Küçük yaştaki öğrencilere bire bir derslerle Arapça öğretimi; her öğrencinin düzeyine göre dinleme, konuşma, okuma ve yazma becerilerinin geliştirilmesi.",
+        ko: "어린 학습자를 대상으로 일대일 아랍어 수업을 진행하며, 각 학습자의 수준에 따라 듣기, 말하기, 읽기, 쓰기 능력을 개발했습니다.",
+        ja: "低年齢の学習者を対象に個別レッスンでアラビア語を指導し、各学習者のレベルに応じて聞く・話す・読む・書く技能を育成した。",
+        id: "Mengajar bahasa Arab kepada pelajar usia dini dalam pelajaran individual, mengembangkan keterampilan menyimak, berbicara, membaca, dan menulis sesuai tingkat masing-masing pelajar."
       },
       responsibilities: {
         en: [
@@ -971,68 +971,68 @@ const CV_DATA = {
         id: "Al-Arish, Mesir"
       },
       summary: {
-        en: "Taught computing and Arabic at Sinai Private School from 9 June 2014 to 9 June 2016, and participated in quality assurance and educational accreditation work in 2015.",
-        ar: "درّست الحاسب الآلي واللغة العربية في مدرسة سيناء الخاصة من 9 يونيو 2014 إلى 9 يونيو 2016، وشاركت في أعمال ضمان الجودة واعتماد التعليم عام 2015.",
-        zh: "2014年6月9日至2016年6月9日在西奈私立学校教授计算机与阿拉伯语，并于2015年参与质量保障与教育认证工作。",
-        es: "Enseñó informática y árabe en la Escuela Privada Sinaí del 9 de junio de 2014 al 9 de junio de 2016, y participó en trabajos de garantía de calidad y acreditación educativa en 2015.",
-        fr: "A enseigné l’informatique et l’arabe à l’École Privée Sinaï du 9 juin 2014 au 9 juin 2016, et a participé aux travaux d’assurance qualité et d’accréditation éducative en 2015.",
-        tr: "9 Haziran 2014 ile 9 Haziran 2016 arasında Sina Özel Okulu’nda bilgisayar ve Arapça öğretti ve 2015 yılında kalite güvencesi ve eğitim akreditasyonu çalışmalarına katıldı.",
-        ko: "2014년 6월 9일부터 2016년 6월 9일까지 시나이 사립학교에서 컴퓨터와 아랍어를 가르쳤고, 2015년 품질보증 및 교육 인증 업무에 참여했습니다.",
-        ja: "2014年6月9日から2016年6月9日までシナイ私立学校でコンピュータとアラビア語を指導し、2015年に品質保証と教育認証の業務に参加した。",
-        id: "Mengajar komputer dan bahasa Arab di Sekolah Swasta Sinai dari 9 Juni 2014 hingga 9 Juni 2016, dan berpartisipasi dalam pekerjaan penjaminan mutu dan akreditasi pendidikan pada 2015."
+        en: "Teaching computing and Arabic at Sinai Private School during 2014–2016, and participating in quality assurance and educational accreditation work in 2015.",
+        ar: "تدريس الحاسب الآلي واللغة العربية بمدرسة سيناء الخاصة خلال الفترة 2014–2016، والمشاركة في أعمال ضمان الجودة واعتماد التعليم عام 2015.",
+        zh: "2014–2016年在西奈私立学校教授计算机与阿拉伯语，并于2015年参与质量保障与教育认证工作。",
+        es: "Enseñanza de informática y árabe en la Escuela Privada Sinaí durante 2014–2016, y participación en trabajos de garantía de calidad y acreditación educativa en 2015.",
+        fr: "Enseignement de l’informatique et de l’arabe à l’École Privée Sinaï pendant la période 2014–2016, et participation aux travaux d’assurance qualité et d’accréditation éducative en 2015.",
+        tr: "2014–2016 döneminde Sina Özel Okulu’nda bilgisayar ve Arapça öğretimi ve 2015 yılında kalite güvencesi ve eğitim akreditasyonu çalışmalarına katılım.",
+        ko: "2014–2016년 시나이 사립학교에서 컴퓨터와 아랍어를 가르쳤고, 2015년 품질보증 및 교육 인증 업무에 참여했습니다.",
+        ja: "2014–2016年にシナイ私立学校でコンピュータとアラビア語を指導し、2015年に品質保証と教育認証の業務に参加した。",
+        id: "Mengajar komputer dan bahasa Arab di Sekolah Swasta Sinai selama 2014–2016, dan berpartisipasi dalam pekerjaan penjaminan mutu dan akreditasi pendidikan pada 2015."
       },
       responsibilities: {
         en: [
           "Teaching computing and digital-literacy fundamentals.",
-          "Teaching Arabic language skills.",
+          "Training Arabic language skills.",
           "Participating in quality assurance and educational accreditation activities.",
           "Using technology to support everyday educational processes."
         ],
         ar: [
           "تدريس الحاسب الآلي وأساسيات المعرفة الرقمية.",
-          "تدريس مهارات اللغة العربية.",
+          "تدريب مهارات اللغة العربية.",
           "المشاركة في أعمال ضمان الجودة واعتماد التعليم.",
           "توظيف التكنولوجيا في دعم العمليات التعليمية اليومية."
         ],
         zh: [
           "教授计算机与数字素养基础。",
-          "教授阿拉伯语技能。",
+          "训练阿拉伯语技能。",
           "参与质量保障与教育认证活动。",
           "运用科技支持日常教育流程。"
         ],
         es: [
           "Enseñanza de informática y alfabetización digital básica.",
-          "Enseñanza de destrezas de lengua árabe.",
+          "Formación en destrezas de lengua árabe.",
           "Participación en actividades de garantía de calidad y acreditación educativa.",
           "Uso de la tecnología para apoyar los procesos educativos cotidianos."
         ],
         fr: [
           "Enseignement de l’informatique et des bases de la littératie numérique.",
-          "Enseignement des compétences en langue arabe.",
+          "Entraînement aux compétences en langue arabe.",
           "Participation aux activités d’assurance qualité et d’accréditation éducative.",
           "Utilisation de la technologie pour soutenir les processus pédagogiques quotidiens."
         ],
         tr: [
           "Bilgisayar ve temel dijital okuryazarlık öğretimi.",
-          "Arapça dil becerilerinin öğretimi.",
+          "Arapça dil becerilerinin eğitimi.",
           "Kalite güvencesi ve eğitim akreditasyonu faaliyetlerine katılım.",
           "Günlük eğitim süreçlerini desteklemek için teknolojiyi kullanma."
         ],
         ko: [
           "컴퓨터 및 디지털 리터러시 기초 교육.",
-          "아랍어 능력 교육.",
+          "아랍어 능력 훈련.",
           "품질보증 및 교육 인증 활동 참여.",
           "일상적인 교육 과정 지원을 위한 기술 활용."
         ],
         ja: [
           "コンピュータとデジタルリテラシーの基礎指導。",
-          "アラビア語技能の指導。",
+          "アラビア語技能の訓練。",
           "品質保証と教育認証活動への参加。",
           "日常の教育プロセスを支えるテクノロジーの活用。"
         ],
         id: [
           "Mengajarkan komputer dan literasi digital dasar.",
-          "Mengajarkan keterampilan bahasa Arab.",
+          "Melatih keterampilan bahasa Arab.",
           "Berpartisipasi dalam kegiatan penjaminan mutu dan akreditasi pendidikan.",
           "Menggunakan teknologi untuk mendukung proses pendidikan sehari-hari."
         ]
@@ -1713,15 +1713,15 @@ const CV_DATA = {
         id: "Diploma Persiapan Guru Bahasa Arab bagi Penutur Bahasa Lain dan Al-Qur’an"
       },
       description: {
-        en: "An 80-hour professional diploma in the methodology of teaching Arabic to non-native speakers and preparing teachers for Qur’an instruction.",
-        ar: "دبلوم مهني من 80 ساعة في منهجية تعليم العربية للناطقين بغيرها وإعداد معلمي القرآن الكريم.",
-        zh: "80学时专业文凭课程，聚焦非母语阿拉伯语教学法及《古兰经》教师培养。",
-        es: "Diplomado profesional de 80 horas en metodología de enseñanza del árabe a no nativos y preparación de docentes para la enseñanza del Corán.",
-        fr: "Diplôme professionnel de 80 heures en méthodologie d’enseignement de l’arabe aux non-natifs et préparation des enseignants du Coran.",
-        tr: "Ana dili Arapça olmayanlara Arapça öğretimi metodolojisi ve Kur’an öğretimi öğretmenlerinin yetiştirilmesine yönelik 80 saatlik mesleki diploma.",
-        ko: "비원어민 대상 아랍어 교수법과 꾸란 교육 교사 양성을 다루는 80시간 전문 디플로마.",
-        ja: "非母語話者向けアラビア語教授法とクルアーン指導教員の養成を扱う80時間の専門ディプロマ。",
-        id: "Diploma profesional 80 jam dalam metodologi pengajaran bahasa Arab bagi penutur non-native dan persiapan guru pengajaran Al-Qur’an."
+        en: "A professional diploma in the methodology of teaching Arabic to non-native speakers and preparing teachers for Qur’an instruction.",
+        ar: "دبلوم مهني في منهجية تعليم العربية للناطقين بغيرها وإعداد معلمي القرآن الكريم.",
+        zh: "专业文凭课程，聚焦非母语阿拉伯语教学法及《古兰经》教师培养。",
+        es: "Diplomado profesional en metodología de enseñanza del árabe a no nativos y preparación de docentes para la enseñanza del Corán.",
+        fr: "Diplôme professionnel en méthodologie d’enseignement de l’arabe aux non-natifs et préparation des enseignants du Coran.",
+        tr: "Ana dili Arapça olmayanlara Arapça öğretimi metodolojisi ve Kur’an öğretimi öğretmenlerinin yetiştirilmesine yönelik mesleki diploma.",
+        ko: "비원어민 대상 아랍어 교수법과 꾸란 교육 교사 양성을 다루는 전문 디플로마.",
+        ja: "非母語話者向けアラビア語教授法とクルアーン指導教員の養成を扱う専門ディプロマ。",
+        id: "Diploma profesional dalam metodologi pengajaran bahasa Arab bagi penutur non-native dan persiapan guru pengajaran Al-Qur’an."
       }
     },
     {
@@ -1761,15 +1761,15 @@ const CV_DATA = {
         id: "Sarjana Sains dan Pendidikan — Divisi Pendidikan Industri"
       },
       description: {
-        en: "Precision Instrument Technology, January 2013.",
-        ar: "تكنولوجيا الأجهزة الدقيقة، يناير 2013.",
-        zh: "精密仪器技术，2013年1月。",
-        es: "Tecnología de Instrumentos de Precisión, enero de 2013.",
-        fr: "Technologie des Instruments de Précision, janvier 2013.",
-        tr: "Hassas Cihaz Teknolojisi, Ocak 2013.",
-        ko: "정밀기기 기술, 2013년 1월.",
-        ja: "精密機器技術、2013年1月。",
-        id: "Teknologi Instrumen Presisi, Januari 2013."
+        en: "Precision Instrument Technology.",
+        ar: "تكنولوجيا الأجهزة الدقيقة.",
+        zh: "精密仪器技术。",
+        es: "Tecnología de Instrumentos de Precisión.",
+        fr: "Technologie des Instruments de Précision.",
+        tr: "Hassas Cihaz Teknolojisi.",
+        ko: "정밀기기 기술.",
+        ja: "精密機器技術。",
+        id: "Teknologi Instrumen Presisi."
       }
     }
   ],
@@ -1826,15 +1826,15 @@ const CV_DATA = {
         id: "Pelatihan Profesional"
       },
       description: {
-        en: "A 320-hour professional training program in Arabic language pedagogy, completed in 2020–2021; it is not an academic master’s degree.",
-        ar: "برنامج تدريب مهني من 320 ساعة في تعليم اللغة العربية، أُنجز في 2020–2021، وليس درجة ماجستير أكاديمية.",
-        zh: "320学时阿拉伯语教学法专业培训课程，于2020–2021年完成；并非学术硕士学位。",
-        es: "Programa de formación profesional de 320 horas en pedagogía de la lengua árabe, completado en 2020–2021; no es un máster académico.",
-        fr: "Programme de formation professionnelle de 320 heures en pédagogie de la langue arabe, achevé en 2020–2021 ; il ne s’agit pas d’un master académique.",
-        tr: "2020–2021 yıllarında tamamlanan, Arapça dil pedagojisinde 320 saatlik mesleki eğitim programı; akademik yüksek lisans derecesi değildir.",
-        ko: "2020–2021년에 이수한 320시간 아랍어 교수법 전문 연수 과정이며, 학술 석사 학위는 아닙니다.",
-        ja: "2020–2021年に修了した、アラビア語教授法に関する320時間の専門研修課程であり、学術的な修士号ではない。",
-        id: "Program pelatihan profesional 320 jam dalam pedagogi bahasa Arab, diselesaikan pada 2020–2021; bukan gelar master akademik."
+        en: "A professional training program in Arabic language pedagogy, completed in 2020–2021; it is not an academic master’s degree.",
+        ar: "برنامج تدريب مهني في تعليم اللغة العربية، أُنجز في 2020–2021، وليس درجة ماجستير أكاديمية.",
+        zh: "阿拉伯语教学法专业培训课程，于2020–2021年完成；并非学术硕士学位。",
+        es: "Programa de formación profesional en pedagogía de la lengua árabe, completado en 2020–2021; no es un máster académico.",
+        fr: "Programme de formation professionnelle en pédagogie de la langue arabe, achevé en 2020–2021 ; il ne s’agit pas d’un master académique.",
+        tr: "2020–2021 yıllarında tamamlanan, Arapça dil pedagojisinde mesleki eğitim programı; akademik yüksek lisans derecesi değildir.",
+        ko: "2020–2021년에 이수한 아랍어 교수법 전문 연수 과정이며, 학술 석사 학위는 아닙니다.",
+        ja: "2020–2021年に修了した、アラビア語教授法に関する専門研修課程であり、学術的な修士号ではない。",
+        id: "Program pelatihan profesional dalam pedagogi bahasa Arab, diselesaikan pada 2020–2021; bukan gelar master akademik."
       }
     },
     {
@@ -1885,88 +1885,88 @@ const CV_DATA = {
         id: "Pelatihan Profesional"
       },
       description: {
-        en: "One integrated 48-hour professional pathway, from January to March 2017, covering leadership, strategic planning, marketing, project management, human resources, and financial management; it is not an academic MBA degree.",
-        ar: "مسار مهني واحد متكامل من 48 ساعة، من يناير إلى مارس 2017، في القيادة والتخطيط الاستراتيجي والتسويق وإدارة المشروعات والموارد البشرية والإدارة المالية، وليس درجة ماجستير أكاديمية في إدارة الأعمال.",
-        zh: "2017年1月至3月的一项48学时综合专业课程，涵盖领导力、战略规划、市场营销、项目管理、人力资源与财务管理；并非学术工商管理硕士学位。",
-        es: "Itinerario profesional integrado de 48 horas, de enero a marzo de 2017, en liderazgo, planificación estratégica, marketing, gestión de proyectos, recursos humanos y gestión financiera; no es un MBA académico.",
-        fr: "Parcours professionnel intégré de 48 heures, de janvier à mars 2017, en leadership, planification stratégique, marketing, gestion de projets, ressources humaines et gestion financière ; il ne s’agit pas d’un MBA académique.",
-        tr: "Ocak–Mart 2017 arasında, liderlik, stratejik planlama, pazarlama, proje yönetimi, insan kaynakları ve finansal yönetimi kapsayan 48 saatlik bütünleşik mesleki program; akademik MBA derecesi değildir.",
-        ko: "2017년 1월부터 3월까지의 48시간 통합 전문 과정으로, 리더십, 전략 기획, 마케팅, 프로젝트 관리, 인적 자원, 재무 관리를 다루며 학술 MBA 학위는 아닙니다.",
-        ja: "2017年1月から3月にかけての48時間の統合専門課程で、リーダーシップ、戦略計画、マーケティング、プロジェクトマネジメント、人事、財務管理を扱う。学術的なMBA学位ではない。",
-        id: "Jalur profesional terpadu 48 jam, dari Januari hingga Maret 2017, mencakup kepemimpinan, perencanaan strategis, pemasaran, manajemen proyek, sumber daya manusia, dan manajemen keuangan; bukan gelar MBA akademik."
+        en: "One integrated professional pathway covering leadership, strategic planning, marketing, project management, human resources, and financial management; it is not an academic MBA degree.",
+        ar: "مسار مهني واحد متكامل في القيادة والتخطيط الاستراتيجي والتسويق وإدارة المشروعات والموارد البشرية والإدارة المالية، وليس درجة ماجستير أكاديمية في إدارة الأعمال.",
+        zh: "一项综合专业课程，涵盖领导力、战略规划、市场营销、项目管理、人力资源与财务管理；并非学术工商管理硕士学位。",
+        es: "Itinerario profesional integrado en liderazgo, planificación estratégica, marketing, gestión de proyectos, recursos humanos y gestión financiera; no es un MBA académico.",
+        fr: "Parcours professionnel intégré en leadership, planification stratégique, marketing, gestion de projets, ressources humaines et gestion financière ; il ne s’agit pas d’un MBA académique.",
+        tr: "Liderlik, stratejik planlama, pazarlama, proje yönetimi, insan kaynakları ve finansal yönetimi kapsayan bütünleşik mesleki program; akademik MBA derecesi değildir.",
+        ko: "통합 전문 과정으로, 리더십, 전략 기획, 마케팅, 프로젝트 관리, 인적 자원, 재무 관리를 다루며 학술 MBA 학위는 아닙니다.",
+        ja: "統合専門課程で、リーダーシップ、戦略計画、マーケティング、プロジェクトマネジメント、人事、財務管理を扱う。学術的なMBA学位ではない。",
+        id: "Jalur profesional terpadu mencakup kepemimpinan, perencanaan strategis, pemasaran, manajemen proyek, sumber daya manusia, dan manajemen keuangan; bukan gelar MBA akademik."
       },
       courses: {
         en: [
-          "Advanced Management & Leadership — 9 hours",
-          "Strategic Planning — 6 hours",
-          "Marketing & Sales Management — 9 hours",
-          "Project Management — 9 hours",
-          "Human Resource Management — 9 hours",
-          "Financial Management — 6 hours"
+          "Advanced Management & Leadership",
+          "Strategic Planning",
+          "Marketing & Sales Management",
+          "Project Management",
+          "Human Resource Management",
+          "Financial Management"
         ],
         ar: [
-          "الإدارة المتقدمة والقيادة — 9 ساعات",
-          "التخطيط الاستراتيجي — 6 ساعات",
-          "إدارة التسويق والمبيعات — 9 ساعات",
-          "إدارة المشروعات — 9 ساعات",
-          "إدارة الموارد البشرية — 9 ساعات",
-          "الإدارة المالية — 6 ساعات"
+          "الإدارة المتقدمة والقيادة",
+          "التخطيط الاستراتيجي",
+          "إدارة التسويق والمبيعات",
+          "إدارة المشروعات",
+          "إدارة الموارد البشرية",
+          "الإدارة المالية"
         ],
         zh: [
-          "高级管理与领导力——9学时",
-          "战略规划——6学时",
-          "营销与销售管理——9学时",
-          "项目管理——9学时",
-          "人力资源管理——9学时",
-          "财务管理——6学时"
+          "高级管理与领导力—",
+          "战略规划—",
+          "营销与销售管理—",
+          "项目管理—",
+          "人力资源管理—",
+          "财务管理—"
         ],
         es: [
-          "Gestión Avanzada y Liderazgo — 9 horas",
-          "Planificación Estratégica — 6 horas",
-          "Gestión de Marketing y Ventas — 9 horas",
-          "Gestión de Proyectos — 9 horas",
-          "Gestión de Recursos Humanos — 9 horas",
-          "Gestión Financiera — 6 horas"
+          "Gestión Avanzada y Liderazgo",
+          "Planificación Estratégica",
+          "Gestión de Marketing y Ventas",
+          "Gestión de Proyectos",
+          "Gestión de Recursos Humanos",
+          "Gestión Financiera"
         ],
         fr: [
-          "Management Avancé et Leadership — 9 heures",
-          "Planification Stratégique — 6 heures",
-          "Gestion du Marketing et des Ventes — 9 heures",
-          "Gestion de Projets — 9 heures",
-          "Gestion des Ressources Humaines — 9 heures",
-          "Gestion Financière — 6 heures"
+          "Management Avancé et Leadership",
+          "Planification Stratégique",
+          "Gestion du Marketing et des Ventes",
+          "Gestion de Projets",
+          "Gestion des Ressources Humaines",
+          "Gestion Financière"
         ],
         tr: [
-          "İleri Yönetim ve Liderlik — 9 saat",
-          "Stratejik Planlama — 6 saat",
-          "Pazarlama ve Satış Yönetimi — 9 saat",
-          "Proje Yönetimi — 9 saat",
-          "İnsan Kaynakları Yönetimi — 9 saat",
-          "Finansal Yönetim — 6 saat"
+          "İleri Yönetim ve Liderlik",
+          "Stratejik Planlama",
+          "Pazarlama ve Satış Yönetimi",
+          "Proje Yönetimi",
+          "İnsan Kaynakları Yönetimi",
+          "Finansal Yönetim"
         ],
         ko: [
-          "고급 경영 및 리더십 — 9시간",
-          "전략 기획 — 6시간",
-          "마케팅 및 영업 관리 — 9시간",
-          "프로젝트 관리 — 9시간",
-          "인적자원 관리 — 9시간",
-          "재무 관리 — 6시간"
+          "고급 경영 및 리더십",
+          "전략 기획",
+          "마케팅 및 영업 관리",
+          "프로젝트 관리",
+          "인적자원 관리",
+          "재무 관리"
         ],
         ja: [
-          "上級マネジメント・リーダーシップ — 9時間",
-          "戦略計画 — 6時間",
-          "マーケティング・営業管理 — 9時間",
-          "プロジェクトマネジメント — 9時間",
-          "人的資源管理 — 9時間",
-          "財務管理 — 6時間"
+          "上級マネジメント・リーダーシップ",
+          "戦略計画",
+          "マーケティング・営業管理",
+          "プロジェクトマネジメント",
+          "人的資源管理",
+          "財務管理"
         ],
         id: [
-          "Manajemen Lanjutan dan Kepemimpinan — 9 jam",
-          "Perencanaan Strategis — 6 jam",
-          "Manajemen Pemasaran dan Penjualan — 9 jam",
-          "Manajemen Proyek — 9 jam",
-          "Manajemen Sumber Daya Manusia — 9 jam",
-          "Manajemen Keuangan — 6 jam"
+          "Manajemen Lanjutan dan Kepemimpinan",
+          "Perencanaan Strategis",
+          "Manajemen Pemasaran dan Penjualan",
+          "Manajemen Proyek",
+          "Manajemen Sumber Daya Manusia",
+          "Manajemen Keuangan"
         ]
       }
     }

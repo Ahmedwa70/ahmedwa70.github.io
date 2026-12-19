@@ -176,8 +176,8 @@
     "algorithm": "sha256",
     "generated": "2026-12-19",
     "fileCount": 25,
-    "totalBytes": 823176,
-    "combined": "a4fc70104082f829b70117b786a605ff8f884e3140ae2940acfcc2c4ba40db10",
+    "totalBytes": 820989,
+    "combined": "aeeffe730767c935ebe2180ecdb13154442d87fbb76333c37d54c71adb7d0953",
     "combinedNote": "sha256 over 'path\\0digest\\n' for every file, in the order listed.",
     "groups": {
       "markup": [
@@ -235,8 +235,8 @@
         "group": "scripts"
       },
       "js/data.js": {
-        "sha256": "f8804fdc13e274c5a852852334032aa7df4431697bed00751bbbcdfe008ac8db",
-        "bytes": 131133,
+        "sha256": "7d506dc7e26f482e7ded068ebbc44765abfe52138878a6901ea76d97dc84cb88",
+        "bytes": 128946,
         "group": "scripts"
       },
       "js/translations.js": {
