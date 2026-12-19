@@ -225,55 +225,55 @@ const CV_DATA = {
       en: [
         "I have spent years teaching Arabic to non-native speakers, working directly with learners from a wide range of linguistic and cultural backgrounds, each bringing a different way of approaching a new language.",
         "I understand the real challenges of learning Arabic as a second language — from its writing system and phonetics to grammar and cultural context — and I design every lesson around that understanding rather than a one-size-fits-all template.",
-        "I combine modern teaching methods with educational technology to build interactive learning experiences, moving beyond rote memorization to make learning Arabic feel like genuine communication rather than a theoretical exercise.",
+        "I integrate communicative teaching methods with educational technology in designing interactive activities focused on using the language for communication.",
         "My professional path brings together industrial education and precision-instrument technology, school teaching in computing and Arabic, participation in quality assurance and educational accreditation, and earlier work in motion graphics and broadcast advertising. Professional training in leadership, strategic planning, and project management further informs how I design and lead educational initiatives."
       ],
       ar: [
         "أعمل مدرسًا للغة العربية للناطقين بغيرها منذ سنوات، وقد أتاح لي هذا المسار التعامل المباشر مع متعلمين من خلفيات لغوية وثقافية متنوعة حول العالم، لكل منهم طريقة تفكير مختلفة في اكتساب لغة جديدة.",
         "أفهم جيدًا التحديات التي تواجه متعلم العربية كلغة ثانية، من نظام الكتابة والصوتيات إلى القواعد والسياق الثقافي، وأصمم دروسي بناءً على هذا الفهم لا على قالب تعليمي واحد يناسب الجميع.",
-        "أدمج بين أساليب التدريس الحديثة والتكنولوجيا التعليمية لبناء تجارب تعلم تفاعلية، بعيدًا عن الحفظ التقليدي، تجعل تعلم العربية عملية تواصل حي أكثر منها درسًا نظريًا.",
+        "أدمج أساليب التدريس التواصلية مع التكنولوجيا التعليمية في تصميم أنشطة تفاعلية تركز على استخدام اللغة في التواصل.",
         "يجمع مساري المهني بين التعليم الصناعي وتكنولوجيا الأجهزة الدقيقة، وتدريس الحاسب الآلي واللغة العربية في المدرسة، والمشاركة في ضمان الجودة واعتماد التعليم، وخبرة سابقة في الرسوم المتحركة والإعلانات التلفزيونية. كما يدعم تأهيلي المهني في القيادة والتخطيط الاستراتيجي وإدارة المشروعات تصميم المبادرات التعليمية وقيادتها."
       ],
       zh: [
         "多年来，我一直从事阿拉伯语作为第二语言的教学工作，直接接触来自世界各地、语言和文化背景各异的学习者，每个人理解新语言的方式都不尽相同。",
         "我深知非母语者学习阿拉伯语所面临的真正挑战——从书写系统、语音到语法和文化背景——我依据这种理解设计每一堂课，而不是套用一成不变的教学模板。",
-        "我将现代教学方法与教育科技相结合，打造互动式学习体验，摆脱死记硬背的传统方式，让学习阿拉伯语更像是一场真实的交流，而非枯燥的理论课。",
+        "我将交际教学法与教育科技相结合，设计注重运用语言进行交流的互动活动。",
         "我的职业道路融合了工业教育与精密仪器技术、学校计算机与阿拉伯语教学、质量保障与教育认证工作，以及早期的动态图形与电视广告经验。我在领导力、战略规划和项目管理方面的专业培训，也为教育项目的设计与领导提供了支持。"
       ],
       es: [
         "Llevo años enseñando árabe a hablantes no nativos, trabajando directamente con estudiantes de una amplia variedad de orígenes lingüísticos y culturales, cada uno con una forma distinta de abordar un nuevo idioma.",
         "Comprendo los verdaderos desafíos de aprender árabe como segunda lengua —desde su sistema de escritura y fonética hasta la gramática y el contexto cultural— y diseño cada clase a partir de esa comprensión, en lugar de aplicar una plantilla única para todos.",
-        "Combino métodos de enseñanza modernos con tecnología educativa para crear experiencias de aprendizaje interactivas, dejando atrás la memorización mecánica para que aprender árabe se sienta como una comunicación real y no como un ejercicio teórico.",
+        "Integro métodos de enseñanza comunicativa con tecnología educativa en el diseño de actividades interactivas centradas en el uso del idioma para comunicarse.",
         "Mi trayectoria profesional combina la educación industrial y la tecnología de instrumentos de precisión, la enseñanza escolar de informática y árabe, la participación en garantía de calidad y acreditación educativa, y una experiencia anterior en grafismo en movimiento y publicidad televisiva. Mi formación profesional en liderazgo, planificación estratégica y gestión de proyectos también respalda el diseño y la dirección de iniciativas educativas."
       ],
       fr: [
         "Depuis plusieurs années, j'enseigne l'arabe à des locuteurs non natifs, en travaillant directement avec des apprenants d'horizons linguistiques et culturels très variés, chacun abordant une nouvelle langue à sa manière.",
         "Je comprends les véritables défis de l'apprentissage de l'arabe en tant que langue seconde — de son système d'écriture et de sa phonétique à sa grammaire et son contexte culturel — et je conçois chaque cours à partir de cette compréhension, plutôt que d'appliquer un modèle unique.",
-        "J'associe des méthodes d'enseignement modernes à la technologie éducative pour créer des expériences d'apprentissage interactives, en allant au-delà de la mémorisation mécanique afin que l'apprentissage de l'arabe ressemble à une véritable communication plutôt qu'à un exercice théorique.",
+        "J’intègre des méthodes d’enseignement communicatives et la technologie éducative dans la conception d’activités interactives centrées sur l’usage de la langue pour communiquer.",
         "Mon parcours professionnel associe l’enseignement industriel et la technologie des instruments de précision, l’enseignement scolaire de l’informatique et de l’arabe, la participation à l’assurance qualité et à l’accréditation éducative, ainsi qu’une expérience antérieure en graphisme animé et publicité télévisée. Ma formation professionnelle en leadership, planification stratégique et gestion de projets soutient également la conception et la conduite d’initiatives éducatives."
       ],
       tr: [
         "Yıllardır ana dili Arapça olmayan öğrencilere Arapça öğretiyorum; dünyanın dört bir yanından, dil ve kültürel geçmişleri birbirinden çok farklı öğrencilerle doğrudan çalışıyorum ve her biri yeni bir dile farklı bir şekilde yaklaşıyor.",
         "Arapçayı ikinci dil olarak öğrenmenin gerçek zorluklarını iyi biliyorum — yazı sistemi ve fonetikten dilbilgisine ve kültürel bağlama kadar — ve her dersi herkese uyan tek bir şablona göre değil, bu anlayış üzerine tasarlıyorum.",
-        "Modern öğretim yöntemlerini eğitim teknolojisiyle birleştirerek etkileşimli öğrenme deneyimleri oluşturuyorum; ezber yerine, Arapça öğrenmeyi teorik bir alıştırmadan çok gerçek bir iletişim deneyimi haline getiriyorum.",
+        "İletişimsel öğretim yöntemlerini eğitim teknolojisiyle birleştirerek, dili iletişimde kullanmaya odaklanan etkileşimli etkinlikler tasarlıyorum.",
         "Mesleki yolculuğum; endüstriyel eğitim ve hassas cihaz teknolojisini, okulda bilgisayar ve Arapça öğretimini, kalite güvencesi ve eğitim akreditasyonu çalışmalarına katılımı ve daha önceki hareketli grafik ile televizyon reklamcılığı deneyimini bir araya getiriyor. Liderlik, stratejik planlama ve proje yönetimindeki mesleki eğitimim, eğitim girişimlerinin tasarlanmasına ve yönetilmesine de katkı sağlıyor."
       ],
       ko: [
         "저는 오랫동안 비원어민을 대상으로 아랍어를 가르쳐 왔으며, 언어적·문화적 배경이 매우 다양한 전 세계 학습자들과 직접 소통해 왔습니다. 각 학습자는 새로운 언어에 접근하는 방식이 저마다 다릅니다.",
         "저는 아랍어를 제2언어로 배우는 데 따르는 실제적인 어려움—문자 체계와 발음부터 문법, 문화적 맥락까지—을 잘 이해하고 있으며, 획일적인 틀이 아니라 이러한 이해를 바탕으로 매 수업을 설계합니다.",
-        "저는 현대적인 교수법과 교육 기술을 결합해 상호작용적인 학습 경험을 만듭니다. 단순 암기를 넘어, 아랍어 학습이 이론적인 연습이 아니라 진정한 소통처럼 느껴지도록 합니다.",
+        "의사소통 중심 교수법과 교육 기술을 결합하여, 의사소통을 위한 언어 사용에 초점을 둔 상호작용 활동을 설계합니다.",
         "제 경력은 산업교육과 정밀기기 기술, 학교에서의 컴퓨터 및 아랍어 교육, 품질보증과 교육 인증 참여, 그리고 이전의 모션 그래픽 및 방송 광고 경험을 아우릅니다. 리더십, 전략 기획, 프로젝트 관리 분야의 전문 연수는 교육 이니셔티브를 설계하고 이끄는 데에도 도움이 됩니다."
       ],
       ja: [
         "私は長年にわたり、非母語話者にアラビア語を教えてきました。世界各地の、言語的・文化的背景が大きく異なる学習者と直接向き合い、それぞれが新しい言語に対して異なるアプローチを持っていることを実感してきました。",
         "文字体系や発音から文法、文化的背景に至るまで、第二言語としてアラビア語を学ぶ際の本質的な難しさを理解しており、画一的なテンプレートではなく、その理解に基づいて一つひとつの授業を設計しています。",
-        "現代的な教授法と教育テクノロジーを組み合わせ、双方向的な学習体験を構築しています。単なる暗記にとどまらず、アラビア語学習が理論的な練習ではなく本物のコミュニケーションのように感じられることを目指しています。",
+        "コミュニカティブな教授法と教育テクノロジーを組み合わせ、コミュニケーションのための言語使用に焦点を当てた双方向型活動を設計しています。",
         "私の専門的歩みは、産業教育と精密機器技術、学校におけるコンピュータとアラビア語の指導、品質保証と教育認証への参加、そしてモーショングラフィックスとテレビ広告の経験を結びつけています。リーダーシップ、戦略計画、プロジェクトマネジメントに関する専門研修も、教育イニシアチブの設計と推進を支えています。"
       ],
       id: [
         "Selama bertahun-tahun saya mengajar bahasa Arab kepada penutur non-native, bekerja langsung dengan pelajar dari beragam latar belakang bahasa dan budaya, yang masing-masing memiliki cara berbeda dalam mempelajari bahasa baru.",
         "Saya memahami tantangan nyata dalam mempelajari bahasa Arab sebagai bahasa kedua — mulai dari sistem tulisan dan fonetik hingga tata bahasa dan konteks budaya — dan saya merancang setiap pelajaran berdasarkan pemahaman tersebut, bukan mengikuti satu templat yang sama untuk semua orang.",
-        "Saya memadukan metode pengajaran modern dengan teknologi pendidikan untuk membangun pengalaman belajar yang interaktif, melampaui hafalan semata agar belajar bahasa Arab terasa seperti komunikasi yang nyata, bukan sekadar latihan teoretis.",
+        "Saya memadukan metode pengajaran komunikatif dengan teknologi pendidikan dalam merancang aktivitas interaktif yang berfokus pada penggunaan bahasa untuk berkomunikasi.",
         "Perjalanan profesional saya memadukan pendidikan industri dan teknologi instrumen presisi, pengajaran komputer dan bahasa Arab di sekolah, partisipasi dalam penjaminan mutu dan akreditasi pendidikan, serta pengalaman sebelumnya dalam grafis gerak dan iklan televisi. Pelatihan profesional saya dalam kepemimpinan, perencanaan strategis, dan manajemen proyek juga mendukung perancangan dan kepemimpinan inisiatif pendidikan."
       ]
     }
@@ -377,26 +377,26 @@ const CV_DATA = {
     {
       id: "hl4",
       value: {
-        en: "Creator",
-        ar: "مبتكر",
-        zh: "创立者",
-        es: "Creador",
-        fr: "Créateur",
-        tr: "Kurucu",
-        ko: "창시자",
-        ja: "創設者",
-        id: "Pencipta"
+        en: "Developer",
+        ar: "مطوّر",
+        zh: "开发者",
+        es: "Desarrollador",
+        fr: "Développeur",
+        tr: "Geliştirici",
+        ko: "개발자",
+        ja: "開発者",
+        id: "Pengembang"
       },
       label: {
-        en: "Educational Innovation",
-        ar: "ابتكار تعليمي",
-        zh: "教育创新",
-        es: "Innovación Educativa",
-        fr: "Innovation Pédagogique",
-        tr: "Eğitimde Yenilik",
-        ko: "교육 혁신",
-        ja: "教育イノベーション",
-        id: "Inovasi Pendidikan"
+        en: "Interactive Learning Design",
+        ar: "تصميم تعلم تفاعلي",
+        zh: "互动学习设计",
+        es: "Diseño de Aprendizaje Interactivo",
+        fr: "Conception d’Apprentissage Interactif",
+        tr: "Etkileşimli Öğrenme Tasarımı",
+        ko: "상호작용형 학습 설계",
+        ja: "双方向型学習デザイン",
+        id: "Desain Pembelajaran Interaktif"
       },
       description: {
         en: "Developer of the Interactive Arabic Learning System — combining interactive lessons, speaking activities, and classroom technology.",
@@ -493,15 +493,15 @@ const CV_DATA = {
         id: "Perancang Materi Pelajaran Interaktif"
       },
       description: {
-        en: "Design and production of interactive listening and conversation lessons, lesson videos, and student cards, used in his own classes with beginning learners.",
-        ar: "تصميم وإنتاج دروس استماع ومحادثة تفاعلية ومقاطع مرئية تعليمية وبطاقات طالب، تُستخدم فعليًا في صفوفه مع المتعلمين المبتدئين.",
-        zh: "设计与制作互动式听力与会话课程、课程视频和学生卡片，并实际用于他面向初学者的课堂。",
-        es: "Diseño y producción de lecciones interactivas de comprensión auditiva y conversación, videos didácticos y fichas para estudiantes, utilizados en sus propias clases con alumnos principiantes.",
-        fr: "Conception et production de leçons interactives d'écoute et de conversation, de vidéos pédagogiques et de fiches pour étudiants, utilisées dans ses propres classes avec des apprenants débutants.",
-        tr: "Kendi sınıflarında başlangıç düzeyindeki öğrencilerle kullandığı etkileşimli dinleme ve konuşma dersleri, ders videoları ve öğrenci kartlarının tasarımı ve üretimi.",
-        ko: "초급 학습자 대상 자신의 수업에서 활용하는 상호작용형 듣기·회화 수업, 수업 영상, 학생 카드의 설계 및 제작.",
-        ja: "初級学習者向けの自身の授業で使用する、インタラクティブなリスニング・会話レッスン、レッスン動画、学生用カードの設計と制作。",
-        id: "Perancangan dan produksi pelajaran menyimak dan percakapan interaktif, video pelajaran, dan kartu siswa, yang digunakan dalam kelasnya sendiri bersama pelajar pemula."
+        en: "Design and production of interactive listening and conversation lessons, lesson videos, and student cards, used in teaching beginning learners.",
+        ar: "تصميم وإنتاج دروس استماع ومحادثة تفاعلية ومقاطع مرئية تعليمية وبطاقات طالب، تُستخدم في تدريس المتعلمين المبتدئين.",
+        zh: "设计与制作互动式听力与会话课程、课程视频和学生卡片，用于初学者教学。",
+        es: "Diseño y producción de lecciones interactivas de comprensión auditiva y conversación, videos didácticos y fichas para estudiantes, utilizados en la enseñanza de alumnos principiantes.",
+        fr: "Conception et production de leçons interactives d’écoute et de conversation, de vidéos pédagogiques et de fiches pour étudiants, utilisées dans l’enseignement des apprenants débutants.",
+        tr: "Etkileşimli dinleme ve konuşma dersleri, ders videoları ve öğrenci kartlarının tasarımı ve üretimi; başlangıç düzeyindeki öğrencilerin öğretiminde kullanılır.",
+        ko: "상호작용형 듣기·회화 수업, 수업 영상, 학생 카드의 설계 및 제작으로, 초급 학습자 교육에 활용됩니다.",
+        ja: "インタラクティブなリスニング・会話レッスン、レッスン動画、学生用カードの設計と制作で、初級学習者の指導に使用されています。",
+        id: "Perancangan dan produksi pelajaran menyimak dan percakapan interaktif, video pelajaran, dan kartu siswa, yang digunakan dalam pengajaran pelajar pemula."
       }
     },
     {
@@ -575,15 +575,15 @@ const CV_DATA = {
         id: "Tiongkok"
       },
       summary: {
-        en: "Teaching Arabic as a Foreign Language to international, non-native learners in China, with an emphasis on learner-centered course design. Combines communicative teaching methods with purpose-built interactive materials, with a focus on communication and practical language use.",
-        ar: "أدرّس اللغة العربية كلغة أجنبية لمتعلمين دوليين غير ناطقين بها في الصين، مع التركيز على تصميم المقررات وفق احتياجات المتعلم، وأجمع في هذا الدور بين أساليب التدريس التواصلية ومواد تفاعلية مُعدّة خصيصًا، مع التركيز على التواصل والتطبيق العملي للغة.",
-        zh: "在中国为国际非母语学习者教授阿拉伯语作为外语，注重以学习者为中心的课程设计。将交际教学法与专门开发的互动教材相结合，注重语言的交流与实际运用。",
-        es: "Enseñanza de árabe como lengua extranjera a estudiantes internacionales no nativos en China, con énfasis en un diseño de curso centrado en el alumno. Combina métodos de enseñanza comunicativa con materiales interactivos diseñados a medida, con énfasis en la comunicación y el uso práctico del idioma.",
-        fr: "Enseignement de l'arabe langue étrangère à des apprenants internationaux non natifs en Chine, avec un accent sur une conception de cours centrée sur l'apprenant. Allie des méthodes d'enseignement communicatives à des supports interactifs conçus sur mesure, en mettant l'accent sur la communication et l'usage pratique de la langue.",
-        tr: "Çin'de uluslararası, ana dili Arapça olmayan öğrencilere yabancı dil olarak Arapça öğretimi; öğrenci merkezli ders tasarımına özel önem verilmektedir. İletişimsel öğretim yöntemlerini amaca özel hazırlanmış etkileşimli materyallerle birleştirir; iletişim ve dilin pratik kullanımına odaklanır.",
-        ko: "중국에서 비원어민 국제 학습자를 대상으로 아랍어를 외국어로 가르치며, 학습자 중심의 강의 설계를 중시합니다. 의사소통 중심 교수법과 목적에 맞게 제작된 상호작용형 교재를 결합하며, 의사소통과 언어의 실제 사용에 중점을 둡니다.",
-        ja: "中国において、非母語話者である国際的な学習者を対象に外国語としてのアラビア語を指導。学習者中心のコース設計を重視し、コミュニカティブな教授法と、目的に応じて独自に開発した双方向型教材を組み合わせ、コミュニケーションと実践的な言語使用に重点を置いている。",
-        id: "Mengajar bahasa Arab sebagai bahasa asing kepada pelajar internasional non-native di Tiongkok, dengan penekanan pada desain kursus yang berpusat pada pelajar. Memadukan metode pengajaran komunikatif dengan materi interaktif yang dirancang khusus, dengan fokus pada komunikasi dan penggunaan bahasa secara praktis."
+        en: "Teaching Arabic as a foreign language to international learners, designing courses according to learner needs, and using communicative teaching methods and interactive materials focused on communication and practical language use.",
+        ar: "تدريس اللغة العربية كلغة أجنبية لمتعلمين دوليين، مع تصميم المقررات وفق احتياجات المتعلم، واستخدام أساليب تدريس تواصلية ومواد تفاعلية تركز على التواصل والتطبيق العملي للغة.",
+        zh: "为国际学习者教授阿拉伯语作为外语，根据学习者需求设计课程，并运用交际教学法与注重交流和语言实际运用的互动教材。",
+        es: "Enseñanza del árabe como lengua extranjera a estudiantes internacionales, con diseño de cursos según las necesidades del alumno y uso de métodos comunicativos y materiales interactivos centrados en la comunicación y el uso práctico del idioma.",
+        fr: "Enseignement de l’arabe langue étrangère à des apprenants internationaux, avec conception des cours selon leurs besoins et usage de méthodes communicatives et de supports interactifs centrés sur la communication et l’usage pratique de la langue.",
+        tr: "Uluslararası öğrencilere yabancı dil olarak Arapça öğretimi; derslerin öğrenci ihtiyaçlarına göre tasarlanması, iletişim ve dilin pratik kullanımına odaklanan iletişimsel öğretim yöntemleri ile etkileşimli materyallerin kullanılması.",
+        ko: "국제 학습자를 대상으로 아랍어를 외국어로 가르치며, 학습자 필요에 따라 강의를 설계하고 의사소통과 언어의 실제 사용에 초점을 둔 의사소통 중심 교수법과 상호작용형 교재를 활용합니다.",
+        ja: "国際的な学習者を対象に外国語としてのアラビア語を指導し、学習者のニーズに応じてコースを設計し、コミュニケーションと実践的な言語使用に焦点を当てたコミュニカティブな教授法と双方向型教材を使用しています。",
+        id: "Mengajar bahasa Arab sebagai bahasa asing kepada pelajar internasional, merancang kursus sesuai kebutuhan pelajar, dan menggunakan metode pengajaran komunikatif serta materi interaktif yang berfokus pada komunikasi dan penggunaan bahasa secara praktis."
       },
       responsibilities: {
         en: [
@@ -1335,15 +1335,15 @@ const CV_DATA = {
         id: "meth1", icon: "chat",
         name: { en: "Communicative Language Teaching", ar: "التعليم التواصلي", zh: "交际教学法", es: "Enseñanza Comunicativa de Idiomas", fr: "Approche Communicative", tr: "İletişimsel Dil Öğretimi", ko: "의사소통 중심 교수법", ja: "コミュニカティブ・アプローチ", id: "Pengajaran Bahasa Komunikatif" },
         description: {
-          en: "Treating language as a tool for real communication, not rote rules.",
-          ar: "التركيز على اللغة كأداة تواصل حقيقي لا كقواعد حفظ.",
-          zh: "将语言视为真实沟通的工具，而非机械的规则。",
-          es: "Tratar el idioma como una herramienta de comunicación real, no un conjunto de reglas memorizadas.",
-          fr: "Considérer la langue comme un outil de communication réelle, et non comme un ensemble de règles à mémoriser.",
-          tr: "Dili ezberlenen kurallar değil, gerçek iletişim aracı olarak ele alma.",
-          ko: "언어를 암기해야 할 규칙이 아니라 실제 소통의 도구로 다룹니다.",
-          ja: "言語を暗記すべき規則としてではなく、実際のコミュニケーションの手段として扱う。",
-          id: "Memperlakukan bahasa sebagai alat komunikasi yang nyata, bukan sekadar aturan hafalan."
+          en: "Using language for communication, not memorization of rules alone.",
+          ar: "استخدام اللغة في التواصل، لا حفظ القواعد وحده.",
+          zh: "运用语言进行交流，而非只记忆规则。",
+          es: "Uso del idioma para comunicarse, no solo memorización de reglas.",
+          fr: "Usage de la langue pour communiquer, et non simple mémorisation des règles.",
+          tr: "Dilin iletişimde kullanılması, yalnızca kuralların ezberlenmesi değil.",
+          ko: "규칙 암기만이 아니라 의사소통을 위한 언어 사용.",
+          ja: "規則の暗記だけでなく、コミュニケーションのための言語使用。",
+          id: "Penggunaan bahasa untuk berkomunikasi, bukan sekadar menghafal aturan."
         }
       },
       {
@@ -1414,15 +1414,15 @@ const CV_DATA = {
   // =======================================================================
   innovation: {
     description: {
-      en: "Combining Arabic language pedagogy with technology to create modern learning experiences.",
-      ar: "الجمع بين علم تدريس اللغة العربية والتكنولوجيا لبناء تجارب تعلم حديثة.",
-      zh: "将阿拉伯语教学法与科技相结合，打造现代化的学习体验。",
-      es: "Combinar la pedagogía de la lengua árabe con la tecnología para crear experiencias de aprendizaje modernas.",
-      fr: "Associer la pédagogie de la langue arabe à la technologie pour créer des expériences d'apprentissage modernes.",
-      tr: "Modern öğrenme deneyimleri oluşturmak için Arapça dil pedagojisini teknoloji ile birleştirme.",
-      ko: "아랍어 교수법과 기술을 결합하여 현대적인 학습 경험을 만듭니다.",
-      ja: "アラビア語教授法とテクノロジーを組み合わせ、現代的な学習体験を創出する。",
-      id: "Memadukan pedagogi bahasa Arab dengan teknologi untuk menciptakan pengalaman belajar modern."
+      en: "Combining Arabic language teaching methodology with educational technology in designing interactive learning experiences.",
+      ar: "الجمع بين منهجية تعليم اللغة العربية والتكنولوجيا التعليمية في تصميم تجارب تعلم تفاعلية.",
+      zh: "将阿拉伯语教学法与教育科技相结合，设计互动式学习体验。",
+      es: "Combinar la metodología de enseñanza de la lengua árabe con la tecnología educativa en el diseño de experiencias de aprendizaje interactivas.",
+      fr: "Associer la méthodologie d’enseignement de la langue arabe à la technologie éducative dans la conception d’expériences d’apprentissage interactives.",
+      tr: "Arapça öğretim metodolojisini eğitim teknolojisiyle birleştirerek etkileşimli öğrenme deneyimleri tasarlama.",
+      ko: "아랍어 교수법과 교육 기술을 결합하여 상호작용형 학습 경험을 설계합니다.",
+      ja: "アラビア語教授法と教育テクノロジーを組み合わせ、双方向型の学習体験を設計する。",
+      id: "Memadukan metodologi pengajaran bahasa Arab dengan teknologi pendidikan dalam merancang pengalaman belajar interaktif."
     },
     areas: [
       { id: "inn1", icon: "layout", name: { en: "Interactive Learning Design", ar: "تصميم التعلم التفاعلي", zh: "互动学习设计", es: "Diseño de Aprendizaje Interactivo", fr: "Conception d'Apprentissage Interactif", tr: "Etkileşimli Öğrenme Tasarımı", ko: "상호작용형 학습 설계", ja: "双方向型学習デザイン", id: "Desain Pembelajaran Interaktif" } },
@@ -1444,15 +1444,15 @@ const CV_DATA = {
       ja: "インタラクティブ・アラビア語学習システム", id: "Sistem Pembelajaran Bahasa Arab Interaktif"
     },
     description: {
-      en: "A digital learning system designed to transform Arabic language acquisition through interactive lessons, speaking practice, modern classroom techniques, and evolving teaching methods — built for learners of every nationality.",
-      ar: "نظام تعليمي رقمي مصمم لتحويل تعلم اللغة العربية من خلال الدروس التفاعلية، وأنشطة التحدث، وتقنيات الصف الحديثة، وأساليب التعليم المتطورة — موجّه للمتعلمين من مختلف الجنسيات.",
-      zh: "一套数字化学习系统，通过互动课程、口语练习、现代课堂技术与不断演进的教学方法，革新阿拉伯语学习方式——面向来自各国的学习者。",
-      es: "Un sistema de aprendizaje digital diseñado para transformar la adquisición del árabe mediante lecciones interactivas, práctica oral, técnicas modernas de aula y métodos de enseñanza en evolución, pensado para estudiantes de cualquier nacionalidad.",
-      fr: "Un système d'apprentissage numérique conçu pour transformer l'acquisition de l'arabe grâce à des cours interactifs, une pratique orale, des techniques de classe modernes et des méthodes d'enseignement évolutives — pensé pour des apprenants de toutes nationalités.",
-      tr: "Etkileşimli dersler, konuşma pratiği, modern sınıf teknikleri ve gelişen öğretim yöntemleriyle Arapça dil edinimini dönüştürmek için tasarlanmış, her milliyetten öğrenci için geliştirilmiş dijital bir öğrenme sistemi.",
-      ko: "상호작용형 수업, 말하기 연습, 현대적인 교실 기법, 그리고 발전하는 교수법을 통해 아랍어 습득 방식을 혁신하기 위해 설계된 디지털 학습 시스템으로, 모든 국적의 학습자를 위해 만들어졌습니다.",
-      ja: "双方向型のレッスン、スピーキング練習、現代的な教室技法、進化し続ける教授法を通じてアラビア語習得のあり方を変えることを目指して設計されたデジタル学習システムで、あらゆる国籍の学習者のために構築されています。",
-      id: "Sistem pembelajaran digital yang dirancang untuk mengubah cara pemerolehan bahasa Arab melalui pelajaran interaktif, latihan berbicara, teknik kelas modern, dan metode pengajaran yang terus berkembang — dibangun untuk pelajar dari segala kebangsaan."
+      en: "A digital learning system for teaching Arabic to non-native speakers through interactive lessons, speaking activities, and classroom techniques.",
+      ar: "نظام تعليمي رقمي لتعليم العربية للناطقين بغيرها من خلال دروس تفاعلية وأنشطة محادثة وتقنيات صفية.",
+      zh: "一套通过互动课程、口语活动与课堂技术教授非母语学习者阿拉伯语的数字化学习系统。",
+      es: "Sistema de aprendizaje digital para enseñar árabe a no nativos mediante lecciones interactivas, actividades orales y técnicas de aula.",
+      fr: "Système d’apprentissage numérique pour enseigner l’arabe aux non-natifs au moyen de cours interactifs, d’activités orales et de techniques de classe.",
+      tr: "Ana dili Arapça olmayanlara etkileşimli dersler, konuşma etkinlikleri ve sınıf teknikleriyle Arapça öğretmeye yönelik dijital öğrenme sistemi.",
+      ko: "상호작용형 수업, 말하기 활동, 교실 기법을 통해 비원어민에게 아랍어를 가르치는 디지털 학습 시스템.",
+      ja: "双方向型レッスン、スピーキング活動、教室技法を通じて非母語話者にアラビア語を教えるデジタル学習システム。",
+      id: "Sistem pembelajaran digital untuk mengajarkan bahasa Arab kepada penutur non-native melalui pelajaran interaktif, aktivitas berbicara, dan teknik kelas."
     },
     features: {
       en: ["Interactive video lessons", "Speaking practice activities", "Structured lesson pathways", "Culturally relevant content"],
